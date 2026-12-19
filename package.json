@@ -1,0 +1,68 @@
+{
+  "name": "dsh-mousehome",
+  "version": "0.1.13",
+  "type": "module",
+  "description": "实验小鼠之家 · Compare laboratory mouse strains, check papers and public supplier prices, and estimate routine colony needs in DeepSeek Harness.",
+  "license": "UNLICENSED",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "mouse-strains",
+    "research",
+    "laboratory-mice",
+    "实验小鼠",
+    "小鼠品系",
+    "mousehome",
+    "supplier-quotes"
+  ],
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./icon": "./assets/icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "lib",
+    "locale",
+    "assets/icon.svg",
+    "assets/icon.png",
+    "skills/mousehome",
+    "PRIVACY.md",
+    "SOURCES.md",
+    "METHODS.md",
+    "NOTICES.md",
+    "docs"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.3 <0.4.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-react",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "author": "gugewang76-ops",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gugewang76-ops/dsh-mousehome.git"
+  },
+  "homepage": "https://github.com/gugewang76-ops/dsh-mousehome#readme",
+  "bugs": {
+    "url": "https://github.com/gugewang76-ops/dsh-mousehome/issues"
+  }
+}

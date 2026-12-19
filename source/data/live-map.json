@@ -1,0 +1,928 @@
+{
+ "vr": {
+  "icr": [
+   {
+    "sku": "201",
+    "url": "https://www.vitalriver.com/rm-find-model/201-cd-1-icr.html",
+    "name": "CD-1®(ICR)IGS",
+    "label": "CD-1 (ICR) IGS"
+   }
+  ],
+  "km": [
+   {
+    "sku": "202",
+    "url": "https://www.vitalriver.com/rm-find-model/202-km.html",
+    "name": "KM",
+    "label": "KM"
+   }
+  ],
+  "nih": [
+   {
+    "sku": "203",
+    "url": "https://www.vitalriver.com/rm-find-model/203-nih-s.html",
+    "name": "NIH(S)",
+    "label": "NIH(S)"
+   }
+  ],
+  "skh": [
+   {
+    "sku": "204",
+    "url": "https://www.vitalriver.com/rm-find-model/204-skh1-hairless.html",
+    "name": "SKH1",
+    "label": "SKH1"
+   }
+  ],
+  "balb": [
+   {
+    "sku": "211",
+    "url": "https://www.vitalriver.com/rm-find-model/211-balb-c.html",
+    "name": "BALB/c",
+    "label": "BALB/c · AnN 来源"
+   }
+  ],
+  "c3h": [
+   {
+    "sku": "212",
+    "url": "https://www.vitalriver.com/rm-find-model/212-c3h.html",
+    "name": "C3H",
+    "label": "C3H/HeNCrl 来源"
+   }
+  ],
+  "b6n": [
+   {
+    "sku": "213",
+    "url": "https://www.vitalriver.com/rm-find-model/213-c57bl-6n.html",
+    "name": "C57BL/6N",
+    "label": "C57BL/6NCrl 来源"
+   }
+  ],
+  "dba2": [
+   {
+    "sku": "214",
+    "url": "https://www.vitalriver.com/rm-find-model/214-dba-2.html",
+    "name": "DBA/2",
+    "label": "DBA/2NCrl 来源"
+   }
+  ],
+  "fvb": [
+   {
+    "sku": "215",
+    "url": "https://www.vitalriver.com/rm-find-model/215-fvb.html",
+    "name": "FVB",
+    "label": "FVB/NCrl 来源"
+   }
+  ],
+  "sjl": [
+   {
+    "sku": "216",
+    "url": "https://www.vitalriver.com/rm-find-model/216-sjl.html",
+    "name": "SJL",
+    "label": "SJL/JOrlIcoCrl 来源"
+   }
+  ],
+  "s129": [
+   {
+    "sku": "217",
+    "url": "https://www.vitalriver.com/rm-find-model/217-129.html",
+    "name": "129",
+    "label": "129S2/SvPasCrl 来源"
+   }
+  ],
+  "dba1": [
+   {
+    "sku": "218",
+    "url": "https://www.vitalriver.com/rm-find-model/218-dba-1.html",
+    "name": "DBA/1",
+    "label": "DBA/1JNCrlj 来源"
+   }
+  ],
+  "b6nf": [
+   {
+    "sku": "219",
+    "url": "https://www.vitalriver.com/rm-find-model/219-c57bl-6jnifdc.html",
+    "name": "C57BL/6JNifdc",
+    "label": "C57BL/6JNifdc"
+   }
+  ],
+  "alb": [
+   {
+    "sku": "220",
+    "url": "https://www.vitalriver.com/rm-find-model/220-b6-albino.html",
+    "name": "B6Albino",
+    "label": "B6 Albino"
+   }
+  ],
+  "apoe": [
+   {
+    "sku": "221",
+    "url": "https://www.vitalriver.com/rm-find-model/221-apoe-ko.html",
+    "name": "ApoE-KO",
+    "label": "ApoE KO · 本公司等位基因"
+   }
+  ],
+  "cd45": [
+   {
+    "sku": "222",
+    "url": "https://www.vitalriver.com/rm-find-model/222-b6-ly51.html",
+    "name": "B6-Ly5.1",
+    "label": "B6-Ly5.1"
+   }
+  ],
+  "ob": [
+   {
+    "sku": "223",
+    "url": "https://www.vitalriver.com/rm-find-model/223-b6-ob.html",
+    "name": "ob/obObese",
+    "label": "ob/ob · Obese"
+   },
+   {
+    "sku": "224",
+    "url": "https://www.vitalriver.com/rm-find-model/223-b6-ob.html",
+    "name": "ob/obLean",
+    "label": "ob 系 · Lean 对照"
+   }
+  ],
+  "b6c3": [
+   {
+    "sku": "301",
+    "url": "https://www.vitalriver.com/rm-find-model/301-b6c3f1.html",
+    "name": "B6C3F1",
+    "label": "B6C3F1"
+   }
+  ],
+  "b6d2": [
+   {
+    "sku": "302",
+    "url": "https://www.vitalriver.com/rm-find-model/302-b6d2f1.html",
+    "name": "B6D2F1",
+    "label": "B6D2F1"
+   }
+  ],
+  "cb6": [
+   {
+    "sku": "303",
+    "url": "https://www.vitalriver.com/rm-find-model/303-cb6f1.html",
+    "name": "CB6F1",
+    "label": "CB6F1"
+   }
+  ],
+  "cd2": [
+   {
+    "sku": "304",
+    "url": "https://www.vitalriver.com/rm-find-model/304-cd2f1.html",
+    "name": "CD2F1",
+    "label": "CD2F1"
+   }
+  ],
+  "nude": [
+   {
+    "sku": "401",
+    "url": "https://www.vitalriver.com/rm-find-model/401-balb-c-nude.html",
+    "name": "BALB/cNude",
+    "label": "BALB/c Nude"
+   }
+  ],
+  "cdnu": [
+   {
+    "sku": "402",
+    "url": "https://www.vitalriver.com/rm-find-model/402-cd-1-nude.html",
+    "name": "CD-1®Nude",
+    "label": "CD-1 Nude"
+   }
+  ],
+  "nunu": [
+   {
+    "sku": "403",
+    "url": "https://www.vitalriver.com/rm-find-model/403-nu-nu.html",
+    "name": "NU/NU",
+    "label": "NU/NU"
+   }
+  ],
+  "scid": [
+   {
+    "sku": "404",
+    "url": "https://www.vitalriver.com/rm-find-model/404-cb-17-scid-fox-chase-scid.html",
+    "name": "CB-17SCID",
+    "label": "CB-17 SCID"
+   }
+  ],
+  "beige": [
+   {
+    "sku": "405",
+    "url": "https://www.vitalriver.com/rm-find-model/405-scid-beige.html",
+    "name": "SCIDBeige",
+    "label": "SCID Beige"
+   }
+  ],
+  "nodscid": [
+   {
+    "sku": "406",
+    "url": "https://www.vitalriver.com/rm-find-model/406-nod-scid.html",
+    "name": "NODSCID",
+    "label": "NOD SCID"
+   }
+  ],
+  "nog": [
+   {
+    "sku": "408",
+    "url": "https://www.vitalriver.com/rm-find-model/408-nog.html",
+    "name": "NOG",
+    "label": "NOG"
+   }
+  ],
+  "exl": [
+   {
+    "sku": "410",
+    "url": "https://www.vitalriver.com/rm-find-model/410-nog-exl.html",
+    "name": "NOG-EXL",
+    "label": "NOG-EXL"
+   }
+  ],
+  "dko": [
+   {
+    "sku": "411",
+    "url": "https://www.vitalriver.com/rm-find-model/411-nog-dko.html",
+    "name": "NOG-dKO",
+    "label": "NOG-dKO"
+   }
+  ],
+  "il2": [
+   {
+    "sku": "412",
+    "url": "https://www.vitalriver.com/rm-find-model/412-hil-2-nog.html",
+    "name": "hIL-2NOG",
+    "label": "hIL-2NOG"
+   }
+  ],
+  "il15": [
+   {
+    "sku": "414",
+    "url": "https://www.vitalriver.com/rm-find-model/414-hil-15-nog.html",
+    "name": "hIL-15NOG",
+    "label": "hIL-15NOG"
+   }
+  ],
+  "nogf": [
+   {
+    "sku": "416",
+    "url": "https://www.vitalriver.com/rm-find-model/416-nogf.html",
+    "name": "NOG-F",
+    "label": "NOG-F"
+   }
+  ],
+  "nogf15": [
+   {
+    "sku": "417",
+    "url": "https://www.vitalriver.com/rm-find-model/417-nogf-hil-15.html",
+    "name": "NOG-F-IL15",
+    "label": "NOG-F-IL15"
+   }
+  ],
+  "w41": [
+   {
+    "sku": "418",
+    "url": "https://www.vitalriver.com/rm-find-model/418-nog-w41.html",
+    "name": "NOG-W",
+    "label": "NOG-W"
+   }
+  ]
+ },
+ "jp": {
+  "alb": [
+   {
+    "sku": "004801",
+    "label": "B6 Albino · B6N- Tyr c-Brd /BrdCrCrl",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "004802",
+    "label": "B6 Albino · B6N- Tyr c-Brd /BrdCrCrl",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "004811",
+    "label": "B6 Albino · B6N- Tyr c-Brd /BrdCrCrl",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "004812",
+    "label": "B6 Albino · B6N- Tyr c-Brd /BrdCrCrl",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "b6c3": [
+   {
+    "sku": "0C6301",
+    "label": "B6C3F1 · B6C3F1/Crl",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0C6302",
+    "label": "B6C3F1 · B6C3F1/Crl",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0C6311",
+    "label": "B6C3F1 · B6C3F1/Crl",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0C6312",
+    "label": "B6C3F1 · B6C3F1/Crl",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "b6d2": [
+   {
+    "sku": "0C6101",
+    "label": "B6D2F1 · B6D2F1/Crl",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0C6102",
+    "label": "B6D2F1 · B6D2F1/Crl",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0C6111",
+    "label": "B6D2F1 · B6D2F1/Crl",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0C6112",
+    "label": "B6D2F1 · B6D2F1/Crl",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "nude": [
+   {
+    "sku": "005511",
+    "label": "BALB/c Nude nu/nu · CAnN.Cg- Foxn1 nu /CrlCrlj",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "005512",
+    "label": "BALB/c Nude nu/nu · CAnN.Cg- Foxn1 nu /CrlCrlj",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "005611",
+    "label": "BALB/c Nude nu/+ · CAnN.Cg- Foxn1 nu /CrlCrlj",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "005612",
+    "label": "BALB/c Nude nu/+ · CAnN.Cg- Foxn1 nu /CrlCrlj",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "scid": [
+   {
+    "sku": "005011",
+    "label": "C.B-17 SCID · CB17/Icr- Prkdc scid /CrlCrlj",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "005012",
+    "label": "C.B-17 SCID · CB17/Icr- Prkdc scid /CrlCrlj",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "c3h": [
+   {
+    "sku": "0C4301",
+    "label": "C3H · C3H/HeNCrl",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0C4302",
+    "label": "C3H · C3H/HeNCrl",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0C4311",
+    "label": "C3H · C3H/HeNCrl",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0C4312",
+    "label": "C3H · C3H/HeNCrl",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "dba1": [
+   {
+    "sku": "004601",
+    "label": "DBA/1 · DBA/1JNCrlj",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "004602",
+    "label": "DBA/1 · DBA/1JNCrlj",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "004611",
+    "label": "DBA/1 · DBA/1JNCrlj",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "004612",
+    "label": "DBA/1 · DBA/1JNCrlj",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "dba2": [
+   {
+    "sku": "0C4401",
+    "label": "DBA/2 · DBA/2NCrl",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0C4402",
+    "label": "DBA/2 · DBA/2NCrl",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0C4411",
+    "label": "DBA/2 · DBA/2NCrl",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0C4412",
+    "label": "DBA/2 · DBA/2NCrl",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "icr": [
+   {
+    "sku": "0C1701",
+    "label": "ICR · Crl:CD1(ICR)",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0C1702",
+    "label": "ICR · Crl:CD1(ICR)",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0C1711",
+    "label": "ICR · Crl:CD1(ICR)",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0C1712",
+    "label": "ICR · Crl:CD1(ICR)",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "cdnu": [
+   {
+    "sku": "005311",
+    "label": "ICR Nude nu/nu · Crlj:CD1- Foxn1 nu",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "005312",
+    "label": "ICR Nude nu/nu · Crlj:CD1- Foxn1 nu",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "005411",
+    "label": "ICR Nude nu/+ · Crlj:CD1- Foxn1 nu",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "005412",
+    "label": "ICR Nude nu/+ · Crlj:CD1- Foxn1 nu",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "nc": [
+   {
+    "sku": "004901",
+    "label": "NC · NC/NgaTndCrlj",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "004902",
+    "label": "NC · NC/NgaTndCrlj",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "004911",
+    "label": "NC · NC/NgaTndCrlj",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "004912",
+    "label": "NC · NC/NgaTndCrlj",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "beige": [
+   {
+    "sku": "005811",
+    "label": "SCID Beige · CB17.Cg- Prkdc scid Lyst bg-J /CrlCrlj",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "005812",
+    "label": "SCID Beige · CB17.Cg- Prkdc scid Lyst bg-J /CrlCrlj",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "sho": [
+   {
+    "sku": "005211",
+    "label": "SHO · Crlj:SHO- Prkdc scid Hr hr",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "005212",
+    "label": "SHO · Crlj:SHO- Prkdc scid Hr hr",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "b6j": [
+   {
+    "sku": "00JA01",
+    "label": "B6J · C57BL/6J",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JA02",
+    "label": "B6J · C57BL/6J",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JA11",
+    "label": "B6J · C57BL/6J",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JA12",
+    "label": "B6J · C57BL/6J",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0AJA01",
+    "label": "B6J-Aged · C57BL/6J-Aged",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0AJA02",
+    "label": "B6J-Aged · C57BL/6J-Aged",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "cba": [
+   {
+    "sku": "00JM01",
+    "label": "CBA/J",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JM02",
+    "label": "CBA/J",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JM11",
+    "label": "CBA/J",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JM12",
+    "label": "CBA/J",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "db": [
+   {
+    "sku": "00JH01",
+    "label": "db db/db · BKS.Cg- Dock7 m +/+Lepr db /J",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JH02",
+    "label": "db db/db · BKS.Cg- Dock7 m +/+Lepr db /J",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JH11",
+    "label": "db db/db · BKS.Cg- Dock7 m +/+Lepr db /J",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JH12",
+    "label": "db db/db · BKS.Cg- Dock7 m +/+Lepr db /J",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JI01",
+    "label": "db m/m · BKS.Cg- Dock7 m +/+Lepr db /J",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JI02",
+    "label": "db m/m · BKS.Cg- Dock7 m +/+Lepr db /J",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JI11",
+    "label": "db m/m · BKS.Cg- Dock7 m +/+Lepr db /J",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JI12",
+    "label": "db m/m · BKS.Cg- Dock7 m +/+Lepr db /J",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JJ01",
+    "label": "db db/+ · BKS.Cg- Dock7 m +/+Lepr db /J",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JJ02",
+    "label": "db db/+ · BKS.Cg- Dock7 m +/+Lepr db /J",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JJ11",
+    "label": "db db/+ · BKS.Cg- Dock7 m +/+Lepr db /J",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JJ12",
+    "label": "db db/+ · BKS.Cg- Dock7 m +/+Lepr db /J",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "nodscid": [
+   {
+    "sku": "00JK11",
+    "label": "NOD SCID · NOD.Cg- Prkdc scid /J",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JK12",
+    "label": "NOD SCID · NOD.Cg- Prkdc scid /J",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "nsg": [
+   {
+    "sku": "00JO11",
+    "label": "NSG · NOD.Cg- Prkdc scid Il2rg tm1Wjl /SzJ",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JO12",
+    "label": "NSG · NOD.Cg- Prkdc scid Il2rg tm1Wjl /SzJ",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "ob": [
+   {
+    "sku": "00JF01",
+    "label": "ob ob/ob · B6.Cg- Lep ob /J",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JF02",
+    "label": "ob ob/ob · B6.Cg- Lep ob /J",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JF11",
+    "label": "ob ob/ob · B6.Cg- Lep ob /J",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JF12",
+    "label": "ob ob/ob · B6.Cg- Lep ob /J",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JG01",
+    "label": "ob ?/+ · B6.Cg- Lep ob /J",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JG02",
+    "label": "ob ?/+ · B6.Cg- Lep ob /J",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JG11",
+    "label": "ob ?/+ · B6.Cg- Lep ob /J",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JG12",
+    "label": "ob ?/+ · B6.Cg- Lep ob /J",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "sjlj": [
+   {
+    "sku": "00JL01",
+    "label": "SJL · SJL/J",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JL02",
+    "label": "SJL · SJL/J",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JL11",
+    "label": "SJL · SJL/J",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "00JL12",
+    "label": "SJL · SJL/J",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "balbj": [
+   {
+    "sku": "0J4101",
+    "label": "BALB/cJ",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0J4102",
+    "label": "BALB/cJ",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0J4111",
+    "label": "BALB/cJ",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0J4112",
+    "label": "BALB/cJ",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "b6nj": [
+   {
+    "sku": "0J4201",
+    "label": "B6NJ",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0J4202",
+    "label": "B6NJ",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0J4211",
+    "label": "B6NJ",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0J4212",
+    "label": "B6NJ",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "balbby": [
+   {
+    "sku": "0J4A01",
+    "label": "BALB/cByJ",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0J4A02",
+    "label": "BALB/cByJ",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0J4A11",
+    "label": "BALB/cByJ",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0J4A12",
+    "label": "BALB/cByJ",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ],
+  "cd45": [
+   {
+    "sku": "0JJB11",
+    "label": "JAXBoy · C57BL/6J- Ptprc em6Lutzy /J",
+    "sex": "雄",
+    "grade": "SPF/VAF"
+   },
+   {
+    "sku": "0JJB12",
+    "label": "JAXBoy · C57BL/6J- Ptprc em6Lutzy /J",
+    "sex": "雌",
+    "grade": "SPF/VAF"
+   }
+  ]
+ }
+}

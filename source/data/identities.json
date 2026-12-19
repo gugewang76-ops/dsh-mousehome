@@ -1,0 +1,1379 @@
+[
+ {
+  "id": "b6j",
+  "name": "C57BL/6J",
+  "aliases": [
+   "B6J",
+   "黑六J",
+   "Black 6J",
+   "黑六",
+   "小黑鼠"
+  ],
+  "jax": "000664",
+  "vrc": "",
+  "term": "C57BL/6J",
+  "family": "b6"
+ },
+ {
+  "id": "b6n",
+  "name": "C57BL/6N",
+  "aliases": [
+   "B6N",
+   "C57BL/6NCrl",
+   "黑六N"
+  ],
+  "jax": "",
+  "vrc": "213",
+  "term": "C57BL/6N",
+  "family": "b6"
+ },
+ {
+  "id": "b6nj",
+  "name": "C57BL/6NJ",
+  "aliases": [
+   "B6NJ"
+  ],
+  "jax": "005304",
+  "vrc": "",
+  "term": "C57BL/6NJ",
+  "family": "b6"
+ },
+ {
+  "id": "b6nf",
+  "name": "C57BL/6JNifdc",
+  "aliases": [
+   "B6JNifdc",
+   "中检院黑六",
+   "219"
+  ],
+  "jax": "",
+  "vrc": "219",
+  "term": "C57BL/6JNifdc",
+  "family": "b6"
+ },
+ {
+  "id": "b6g",
+  "name": "C57BL/6JGpt",
+  "aliases": [
+   "B6JGpt",
+   "N000013"
+  ],
+  "jax": "",
+  "vrc": "",
+  "term": "C57BL/6JGpt",
+  "family": "b6"
+ },
+ {
+  "id": "b6",
+  "name": "C57BL/6（亚系未明）",
+  "aliases": [
+   "C57",
+   "黑六",
+   "B6",
+   "C57BL/6",
+   "C57BL6",
+   "SM-001"
+  ],
+  "jax": "",
+  "vrc": "",
+  "term": "C57BL/6 mice",
+  "family": "b6"
+ },
+ {
+  "id": "balb",
+  "name": "BALB/c",
+  "aliases": [
+   "BALB/cAnN",
+   "白色近交鼠",
+   "BALB/cAnNCrl"
+  ],
+  "jax": "",
+  "vrc": "211",
+  "term": "BALB/c mice",
+  "family": "balb"
+ },
+ {
+  "id": "balbj",
+  "name": "BALB/cJ",
+  "aliases": [
+   "BALBcJ"
+  ],
+  "jax": "000651",
+  "vrc": "",
+  "term": "BALB/cJ",
+  "family": "balb"
+ },
+ {
+  "id": "balbby",
+  "name": "BALB/cByJ",
+  "aliases": [
+   "BALB/cBy",
+   "CBy"
+  ],
+  "jax": "001026",
+  "vrc": "",
+  "term": "BALB/cByJ",
+  "family": "balb"
+ },
+ {
+  "id": "balbg",
+  "name": "BALB/cJGpt",
+  "aliases": [
+   "N000020"
+  ],
+  "jax": "",
+  "vrc": "",
+  "term": "BALB/cJGpt",
+  "family": "balb"
+ },
+ {
+  "id": "icr",
+  "name": "ICR / CD-1",
+  "aliases": [
+   "ICR",
+   "CD1",
+   "CD-1",
+   "CD-1 IGS",
+   "ICR小鼠"
+  ],
+  "jax": "",
+  "vrc": "201",
+  "term": "ICR mice",
+  "family": "out"
+ },
+ {
+  "id": "km",
+  "name": "KM 昆明小鼠",
+  "aliases": [
+   "KM",
+   "昆明鼠",
+   "昆明种",
+   "Kunming"
+  ],
+  "jax": "",
+  "vrc": "202",
+  "term": "Kunming mice",
+  "family": "out"
+ },
+ {
+  "id": "nih",
+  "name": "NIH(S)",
+  "aliases": [
+   "NIH Swiss",
+   "NIH小鼠"
+  ],
+  "jax": "",
+  "vrc": "203",
+  "term": "NIH Swiss mice",
+  "family": "out"
+ },
+ {
+  "id": "skh",
+  "name": "SKH1",
+  "aliases": [
+   "SKH-1",
+   "无毛鼠",
+   "Hairless"
+  ],
+  "jax": "",
+  "vrc": "204",
+  "term": "SKH-1 hairless",
+  "family": "hair"
+ },
+ {
+  "id": "c3h",
+  "name": "C3H",
+  "aliases": [
+   "C3H系"
+  ],
+  "jax": "",
+  "vrc": "212",
+  "term": "C3H mice",
+  "family": "c3"
+ },
+ {
+  "id": "c3hj",
+  "name": "C3H/HeJ",
+  "aliases": [
+   "C3HHeJ"
+  ],
+  "jax": "000659",
+  "vrc": "",
+  "term": "C3H/HeJ",
+  "family": "c3"
+ },
+ {
+  "id": "c3hou",
+  "name": "C3H/HeOuJ",
+  "aliases": [
+   "C3HHeOuJ"
+  ],
+  "jax": "000635",
+  "vrc": "",
+  "term": "C3H/HeOuJ",
+  "family": "c3"
+ },
+ {
+  "id": "dba2",
+  "name": "DBA/2",
+  "aliases": [
+   "DBA2"
+  ],
+  "jax": "",
+  "vrc": "214",
+  "term": "DBA/2 mice",
+  "family": "dba2"
+ },
+ {
+  "id": "dba2j",
+  "name": "DBA/2J",
+  "aliases": [
+   "D2J",
+   "D2"
+  ],
+  "jax": "000671",
+  "vrc": "",
+  "term": "DBA/2J",
+  "family": "dba2"
+ },
+ {
+  "id": "dba1",
+  "name": "DBA/1",
+  "aliases": [
+   "DBA1"
+  ],
+  "jax": "",
+  "vrc": "218",
+  "term": "DBA/1 mice",
+  "family": "dba1"
+ },
+ {
+  "id": "dba1j",
+  "name": "DBA/1J",
+  "aliases": [
+   "D1J"
+  ],
+  "jax": "000670",
+  "vrc": "",
+  "term": "DBA/1J",
+  "family": "dba1"
+ },
+ {
+  "id": "fvb",
+  "name": "FVB/N",
+  "aliases": [
+   "FVB",
+   "FVB/NCrl"
+  ],
+  "jax": "",
+  "vrc": "215",
+  "term": "FVB/N mice",
+  "family": "fvb"
+ },
+ {
+  "id": "fvbj",
+  "name": "FVB/NJ",
+  "aliases": [
+   "FVBNJ"
+  ],
+  "jax": "001800",
+  "vrc": "",
+  "term": "FVB/NJ",
+  "family": "fvb"
+ },
+ {
+  "id": "sjl",
+  "name": "SJL",
+  "aliases": [
+   "Swiss Jim Lambert"
+  ],
+  "jax": "",
+  "vrc": "216",
+  "term": "SJL mice",
+  "family": "sjl"
+ },
+ {
+  "id": "sjlj",
+  "name": "SJL/J",
+  "aliases": [
+   "SJLJ"
+  ],
+  "jax": "000686",
+  "vrc": "",
+  "term": "SJL/J",
+  "family": "sjl"
+ },
+ {
+  "id": "s129",
+  "name": "129 系",
+  "aliases": [
+   "129",
+   "129/Sv"
+  ],
+  "jax": "",
+  "vrc": "217",
+  "term": "129/Sv mice",
+  "family": "s129"
+ },
+ {
+  "id": "s129j",
+  "name": "129S1/SvImJ",
+  "aliases": [
+   "129S1",
+   "129S1/SvIm"
+  ],
+  "jax": "002448",
+  "vrc": "",
+  "term": "129S1/SvImJ",
+  "family": "s129"
+ },
+ {
+  "id": "alb",
+  "name": "B6 Albino",
+  "aliases": [
+   "白B6",
+   "白化B6",
+   "白化黑六"
+  ],
+  "jax": "",
+  "vrc": "220",
+  "term": "albino C57BL/6",
+  "family": "b6"
+ },
+ {
+  "id": "aj",
+  "name": "A/J",
+  "aliases": [
+   "AJ mice"
+  ],
+  "jax": "000646",
+  "vrc": "",
+  "term": "A/J mice",
+  "family": "a"
+ },
+ {
+  "id": "cba",
+  "name": "CBA/J",
+  "aliases": [
+   "CBAJ"
+  ],
+  "jax": "000656",
+  "vrc": "",
+  "term": "CBA/J mice",
+  "family": "cba"
+ },
+ {
+  "id": "cbaca",
+  "name": "CBA/CaJ",
+  "aliases": [
+   "CBACaJ"
+  ],
+  "jax": "000654",
+  "vrc": "",
+  "term": "CBA/CaJ",
+  "family": "cba"
+ },
+ {
+  "id": "b10",
+  "name": "C57BL/10J",
+  "aliases": [
+   "B10",
+   "B10J"
+  ],
+  "jax": "000665",
+  "vrc": "",
+  "term": "C57BL/10J",
+  "family": "b10"
+ },
+ {
+  "id": "bks",
+  "name": "C57BLKS/J",
+  "aliases": [
+   "BKS"
+  ],
+  "jax": "000662",
+  "vrc": "",
+  "term": "C57BLKS/J",
+  "family": "bks"
+ },
+ {
+  "id": "akr",
+  "name": "AKR/J",
+  "aliases": [
+   "AKR"
+  ],
+  "jax": "000648",
+  "vrc": "",
+  "term": "AKR/J",
+  "family": "akr"
+ },
+ {
+  "id": "cast",
+  "name": "CAST/EiJ",
+  "aliases": [
+   "CAST"
+  ],
+  "jax": "000928",
+  "vrc": "",
+  "term": "CAST/EiJ",
+  "family": "wild"
+ },
+ {
+  "id": "wsb",
+  "name": "WSB/EiJ",
+  "aliases": [
+   "WSB"
+  ],
+  "jax": "001145",
+  "vrc": "",
+  "term": "WSB/EiJ",
+  "family": "wild"
+ },
+ {
+  "id": "pwd",
+  "name": "PWD/PhJ",
+  "aliases": [
+   "PWD"
+  ],
+  "jax": "004660",
+  "vrc": "",
+  "term": "PWD/PhJ",
+  "family": "wild"
+ },
+ {
+  "id": "do",
+  "name": "J:DO",
+  "aliases": [
+   "DO mice",
+   "Diversity Outbred",
+   "遗传多样性小鼠"
+  ],
+  "jax": "009376",
+  "vrc": "",
+  "term": "Diversity Outbred mice",
+  "family": "out"
+ },
+ {
+  "id": "btbr",
+  "name": "BTBR T+ Itpr3tf/J",
+  "aliases": [
+   "BTBR",
+   "黑褐鼠"
+  ],
+  "jax": "002282",
+  "vrc": "",
+  "term": "BTBR mice",
+  "family": "btbr"
+ },
+ {
+  "id": "nzw",
+  "name": "NZW/LacJ",
+  "aliases": [
+   "NZW"
+  ],
+  "jax": "001058",
+  "vrc": "",
+  "term": "NZW/LacJ",
+  "family": "nz"
+ },
+ {
+  "id": "nzf",
+  "name": "NZBWF1/J",
+  "aliases": [
+   "NZB/W F1"
+  ],
+  "jax": "100008",
+  "vrc": "",
+  "term": "NZB/W F1 mice",
+  "family": "nz"
+ },
+ {
+  "id": "b6c3",
+  "name": "B6C3F1",
+  "aliases": [
+   "B6C3F1/J"
+  ],
+  "jax": "100010",
+  "vrc": "301",
+  "term": "B6C3F1 mice",
+  "family": "f1"
+ },
+ {
+  "id": "b6d2",
+  "name": "B6D2F1",
+  "aliases": [
+   "B6D2F1/J",
+   "BDF1"
+  ],
+  "jax": "100006",
+  "vrc": "302",
+  "term": "B6D2F1 mice",
+  "family": "f1"
+ },
+ {
+  "id": "cb6",
+  "name": "CB6F1",
+  "aliases": [
+   "CB6F1/J"
+  ],
+  "jax": "100007",
+  "vrc": "303",
+  "term": "CB6F1 mice",
+  "family": "f1"
+ },
+ {
+  "id": "cd2",
+  "name": "CD2F1",
+  "aliases": [
+   "CDF1"
+  ],
+  "jax": "",
+  "vrc": "304",
+  "term": "CD2F1 mice",
+  "family": "f1"
+ },
+ {
+  "id": "nude",
+  "name": "BALB/c Nude",
+  "aliases": [
+   "裸鼠",
+   "BALB/c-nu",
+   "BALB/c nu/nu",
+   "胸腺缺陷鼠"
+  ],
+  "jax": "",
+  "vrc": "401",
+  "term": "BALB/c nude mice",
+  "family": "nude"
+ },
+ {
+  "id": "cdnu",
+  "name": "CD-1 Nude",
+  "aliases": [
+   "ICR裸鼠",
+   "CD1裸鼠"
+  ],
+  "jax": "",
+  "vrc": "402",
+  "term": "CD-1 nude mice",
+  "family": "nude"
+ },
+ {
+  "id": "nunu",
+  "name": "NU/NU（远交）",
+  "aliases": [
+   "NU/NU",
+   "裸鼠",
+   "athymic nude"
+  ],
+  "jax": "",
+  "vrc": "403",
+  "term": "athymic nude mice",
+  "family": "nude"
+ },
+ {
+  "id": "scid",
+  "name": "CB-17 SCID",
+  "aliases": [
+   "C.B-17 scid",
+   "SCID",
+   "CB17SCID"
+  ],
+  "jax": "",
+  "vrc": "404",
+  "term": "CB-17 SCID mice",
+  "family": "scid"
+ },
+ {
+  "id": "beige",
+  "name": "SCID Beige",
+  "aliases": [
+   "SCID-beige"
+  ],
+  "jax": "",
+  "vrc": "405",
+  "term": "SCID beige mice",
+  "family": "scid"
+ },
+ {
+  "id": "nodscid",
+  "name": "NOD SCID",
+  "aliases": [
+   "NOD/SCID",
+   "NOD-scid"
+  ],
+  "jax": "001303",
+  "vrc": "406",
+  "term": "NOD/SCID mice",
+  "family": "scid"
+ },
+ {
+  "id": "nsg",
+  "name": "NSG",
+  "aliases": [
+   "NOD scid gamma",
+   "NOD.Cg-Prkdcscid Il2rgtm1Wjl/SzJ"
+  ],
+  "jax": "005557",
+  "vrc": "",
+  "term": "NSG mice",
+  "family": "gamma"
+ },
+ {
+  "id": "nog",
+  "name": "NOG",
+  "aliases": [
+   "NOG mouse",
+   "NOD/Shi-scid IL2Rγnull"
+  ],
+  "jax": "",
+  "vrc": "408",
+  "term": "NOG mice",
+  "family": "gamma"
+ },
+ {
+  "id": "ncg",
+  "name": "NCG",
+  "aliases": [
+   "NCG小鼠",
+   "T001475"
+  ],
+  "jax": "",
+  "vrc": "",
+  "term": "NCG mice",
+  "family": "gamma"
+ },
+ {
+  "id": "mnsg",
+  "name": "M-NSG",
+  "aliases": [
+   "MNSG",
+   "南模NSG"
+  ],
+  "jax": "",
+  "vrc": "",
+  "term": "M-NSG mice",
+  "family": "gamma"
+ },
+ {
+  "id": "exl",
+  "name": "NOG-EXL",
+  "aliases": [
+   "NOG EXL"
+  ],
+  "jax": "",
+  "vrc": "410",
+  "term": "NOG-EXL",
+  "family": "gamma"
+ },
+ {
+  "id": "dko",
+  "name": "NOG-dKO",
+  "aliases": [
+   "NOG dKO"
+  ],
+  "jax": "",
+  "vrc": "411",
+  "term": "NOG-dKO",
+  "family": "gamma"
+ },
+ {
+  "id": "il2",
+  "name": "hIL-2 NOG",
+  "aliases": [
+   "NOG IL2"
+  ],
+  "jax": "",
+  "vrc": "412",
+  "term": "NOG-IL-2",
+  "family": "gamma"
+ },
+ {
+  "id": "il15",
+  "name": "hIL-15 NOG",
+  "aliases": [
+   "NOG IL15"
+  ],
+  "jax": "",
+  "vrc": "414",
+  "term": "NOG-IL-15",
+  "family": "gamma"
+ },
+ {
+  "id": "nogf",
+  "name": "NOG-F",
+  "aliases": [
+   "NOGF"
+  ],
+  "jax": "",
+  "vrc": "416",
+  "term": "NOG-F mice",
+  "family": "gamma"
+ },
+ {
+  "id": "nogf15",
+  "name": "NOG-F hIL-15",
+  "aliases": [
+   "NOGF-hIL15"
+  ],
+  "jax": "",
+  "vrc": "417",
+  "term": "NOG-F IL15",
+  "family": "gamma"
+ },
+ {
+  "id": "w41",
+  "name": "NOG-W41",
+  "aliases": [
+   "NOG-W"
+  ],
+  "jax": "",
+  "vrc": "418",
+  "term": "NOG-W41",
+  "family": "gamma"
+ },
+ {
+  "id": "rag1",
+  "name": "B6 Rag1 缺失",
+  "aliases": [
+   "Rag1 KO",
+   "Rag1-/-",
+   "Rag1 null"
+  ],
+  "jax": "002216",
+  "vrc": "",
+  "term": "Rag1-deficient mice",
+  "family": "rag"
+ },
+ {
+  "id": "rag2",
+  "name": "B6 Rag2 缺失",
+  "aliases": [
+   "Rag2 KO",
+   "Rag2-/-",
+   "Rag2 null"
+  ],
+  "jax": "008449",
+  "vrc": "",
+  "term": "Rag2-deficient mice",
+  "family": "rag"
+ },
+ {
+  "id": "cd45",
+  "name": "B6-Ly5.1",
+  "aliases": [
+   "CD45.1",
+   "B6.SJL",
+   "Ptprca"
+  ],
+  "jax": "002014",
+  "vrc": "222",
+  "term": "CD45.1 mice",
+  "family": "marker"
+ },
+ {
+  "id": "ob",
+  "name": "Lep ob/ob",
+  "aliases": [
+   "ob/ob",
+   "OB鼠",
+   "瘦素缺陷",
+   "leptin deficient"
+  ],
+  "jax": "000632",
+  "vrc": "223",
+  "term": "ob/ob mice",
+  "family": "met"
+ },
+ {
+  "id": "db",
+  "name": "BKS Lepr db/db",
+  "aliases": [
+   "db/db",
+   "DB鼠",
+   "瘦素受体缺陷",
+   "Leprdb"
+  ],
+  "jax": "000642",
+  "vrc": "225",
+  "term": "db/db mice",
+  "family": "met"
+ },
+ {
+  "id": "db6",
+  "name": "B6 Lepr db/db",
+  "aliases": [
+   "B6-db",
+   "B6 db/db",
+   "db/db",
+   "DB鼠",
+   "瘦素受体缺陷",
+   "Leprdb"
+  ],
+  "jax": "000697",
+  "vrc": "",
+  "term": "C57BL/6J db/db",
+  "family": "met"
+ },
+ {
+  "id": "dio",
+  "name": "C57BL/6J DIO",
+  "aliases": [
+   "DIO",
+   "饮食诱导肥胖",
+   "高脂小鼠"
+  ],
+  "jax": "380050",
+  "vrc": "",
+  "term": "diet-induced obesity C57BL/6J",
+  "family": "met"
+ },
+ {
+  "id": "dioc",
+  "name": "C57BL/6J DIO Control",
+  "aliases": [
+   "DIO对照"
+  ],
+  "jax": "380056",
+  "vrc": "",
+  "term": "C57BL/6J control diet",
+  "family": "met"
+ },
+ {
+  "id": "nod",
+  "name": "NOD/ShiLtJ",
+  "aliases": [
+   "NOD",
+   "自发一型糖尿病",
+   "NOD小鼠"
+  ],
+  "jax": "001976",
+  "vrc": "",
+  "term": "NOD/ShiLtJ",
+  "family": "t1"
+ },
+ {
+  "id": "akita",
+  "name": "Ins2 Akita",
+  "aliases": [
+   "Akita",
+   "糖尿病Akita"
+  ],
+  "jax": "003548",
+  "vrc": "",
+  "term": "Ins2 Akita mice",
+  "family": "t1"
+ },
+ {
+  "id": "nzo",
+  "name": "NZO/HlLtJ",
+  "aliases": [
+   "NZO"
+  ],
+  "jax": "002105",
+  "vrc": "",
+  "term": "NZO/HlLtJ",
+  "family": "met"
+ },
+ {
+  "id": "kkay",
+  "name": "KK-Ay",
+  "aliases": [
+   "KK-Ay",
+   "KK.Cg-Ay/J"
+  ],
+  "jax": "002468",
+  "vrc": "",
+  "term": "KK-Ay mice",
+  "family": "met"
+ },
+ {
+  "id": "apoe",
+  "name": "Apoe 缺失",
+  "aliases": [
+   "ApoE KO",
+   "ApoE-/-",
+   "Apoe knockout"
+  ],
+  "jax": "002052",
+  "vrc": "221",
+  "term": "ApoE-deficient mice",
+  "family": "cv"
+ },
+ {
+  "id": "ldlr",
+  "name": "Ldlr 缺失",
+  "aliases": [
+   "LDLR KO",
+   "Ldlr-/-",
+   "LDLR knockout"
+  ],
+  "jax": "002207",
+  "vrc": "",
+  "term": "LDLR-deficient mice",
+  "family": "cv"
+ },
+ {
+  "id": "mdx",
+  "name": "B10 Dmd mdx",
+  "aliases": [
+   "mdx",
+   "肌营养不良",
+   "mdx小鼠"
+  ],
+  "jax": "001801",
+  "vrc": "",
+  "term": "mdx mice",
+  "family": "mdx"
+ },
+ {
+  "id": "d2mdx",
+  "name": "D2-mdx",
+  "aliases": [
+   "D2.B10-Dmd"
+  ],
+  "jax": "013141",
+  "vrc": "",
+  "term": "D2-mdx",
+  "family": "mdx"
+ },
+ {
+  "id": "rd10",
+  "name": "Pde6b rd10",
+  "aliases": [
+   "rd10",
+   "视网膜色素变性"
+  ],
+  "jax": "004297",
+  "vrc": "",
+  "term": "rd10 mice",
+  "family": "rd"
+ },
+ {
+  "id": "min",
+  "name": "Apc Min/+",
+  "aliases": [
+   "ApcMin",
+   "Min小鼠"
+  ],
+  "jax": "002020",
+  "vrc": "",
+  "term": "ApcMin mice",
+  "family": "tumor"
+ },
+ {
+  "id": "avy",
+  "name": "Agouti viable yellow",
+  "aliases": [
+   "Avy",
+   "可存活黄色",
+   "小鼠表观遗传"
+  ],
+  "jax": "000017",
+  "vrc": "",
+  "term": "viable yellow agouti mice",
+  "family": "met"
+ },
+ {
+  "id": "nrg",
+  "name": "NRG",
+  "aliases": [
+   "NOD Rag gamma"
+  ],
+  "jax": "007799",
+  "vrc": "",
+  "term": "NRG mice",
+  "family": "gamma"
+ },
+ {
+  "id": "yfph",
+  "name": "Thy1-YFP-H",
+  "aliases": [
+   "YFP-H"
+  ],
+  "jax": "003782",
+  "vrc": "",
+  "term": "Thy1-YFP-H",
+  "family": "marker"
+ },
+ {
+  "id": "nyg",
+  "name": "NYG",
+  "aliases": [
+   "NYG小鼠"
+  ],
+  "jax": "",
+  "vrc": "",
+  "term": "NYG mice",
+  "family": "gamma"
+ },
+ {
+  "id": "nc",
+  "name": "NC/Nga",
+  "aliases": [
+   "NC小鼠"
+  ],
+  "jax": "",
+  "vrc": "",
+  "term": "NC/Nga mice",
+  "family": "nc"
+ },
+ {
+  "id": "sho",
+  "name": "SHO",
+  "aliases": [
+   "SCID hairless outbred"
+  ],
+  "jax": "",
+  "vrc": "",
+  "term": "SHO mice",
+  "family": "hair"
+ },
+ {
+  "id": "nmri",
+  "name": "NMRI",
+  "aliases": [
+   "Rj:NMRI"
+  ],
+  "jax": "",
+  "vrc": "",
+  "term": "NMRI mice",
+  "family": "out"
+ },
+ {
+  "id": "swiss",
+  "name": "SWISS",
+  "aliases": [
+   "Rj:SWISS",
+   "Swiss小鼠"
+  ],
+  "jax": "",
+  "vrc": "",
+  "term": "Swiss mice",
+  "family": "out"
+ },
+ {
+  "id": "b6cba",
+  "name": "B6CBAF1",
+  "aliases": [
+   "B6CBAF1/J"
+  ],
+  "jax": "100011",
+  "vrc": "",
+  "term": "B6CBAF1 mice",
+  "family": "f1"
+ },
+ {
+  "id": "b6sjl",
+  "name": "B6SJLF1",
+  "aliases": [
+   "B6SJLF1/J"
+  ],
+  "jax": "100012",
+  "vrc": "",
+  "term": "B6SJLF1 mice",
+  "family": "f1"
+ },
+ {
+  "id": "nxg",
+  "name": "NXG",
+  "aliases": [
+   "JANVIER NXG"
+  ],
+  "jax": "",
+  "vrc": "",
+  "term": "NXG mice",
+  "family": "gamma"
+ },
+ {
+  "id": "nmrinu",
+  "name": "NMRI Nude",
+  "aliases": [
+   "NMRI-nu",
+   "裸鼠"
+  ],
+  "jax": "",
+  "vrc": "",
+  "term": "NMRI nude mice",
+  "family": "nude"
+ },
+ {
+  "id": "athym",
+  "name": "Rj:ATHYM Nude",
+  "aliases": [
+   "ATHYM Nude",
+   "裸鼠"
+  ],
+  "jax": "",
+  "vrc": "",
+  "term": "athymic nude mice",
+  "family": "nude"
+ },
+ {
+  "id": "b6cf1",
+  "name": "B6CF1",
+  "aliases": [
+   "B6CF1/Rj"
+  ],
+  "jax": "",
+  "vrc": "",
+  "term": "B6CF1 mice",
+  "family": "f1"
+ },
+ {
+  "id": "c3d2",
+  "name": "C3D2F1",
+  "aliases": [
+   "C3D2F1/J"
+  ],
+  "jax": "100004",
+  "vrc": "",
+  "term": "C3D2F1 mice",
+  "family": "f1"
+ },
+ {
+  "id": "b6129",
+  "name": "B6129F1",
+  "aliases": [
+   "B6129PF1",
+   "B6129SF1"
+  ],
+  "jax": "",
+  "vrc": "",
+  "term": "B6129F1 mice",
+  "family": "f1"
+ },
+ {
+  "id": "nor",
+  "name": "NOR/LtJ",
+  "aliases": [
+   "NOR mice"
+  ],
+  "jax": "002050",
+  "vrc": "",
+  "term": "NOR/LtJ",
+  "family": "t1"
+ },
+ {
+  "id": "caf1",
+  "name": "CAF1/J",
+  "aliases": [
+   "CAF1"
+  ],
+  "jax": "100003",
+  "vrc": "",
+  "term": "CAF1 mice",
+  "family": "f1"
+ },
+ {
+  "id": "fvbhr",
+  "name": "FVB Hairless",
+  "aliases": [
+   "FVB/N-hr",
+   "无毛鼠"
+  ],
+  "jax": "",
+  "vrc": "",
+  "term": "FVB hairless mice",
+  "family": "hair"
+ },
+ {
+  "id": "b6hr",
+  "name": "B6N Hairless",
+  "aliases": [
+   "C57BL/6N-hr",
+   "无毛鼠"
+  ],
+  "jax": "",
+  "vrc": "",
+  "term": "B6 hairless mice",
+  "family": "hair"
+ },
+ {
+  "id": "bndg",
+  "name": "B-NDG",
+  "aliases": [
+   "BNDG",
+   "百奥赛图NDG",
+   "110586"
+  ],
+  "jax": "",
+  "vrc": "",
+  "term": "B-NDG mice",
+  "family": "gamma"
+ },
+ {
+  "id": "b6slc",
+  "name": "C57BL/6NCrSlc",
+  "aliases": [
+   "B6NCrSlc"
+  ],
+  "jax": "",
+  "vrc": "",
+  "term": "C57BL/6NCrSlc",
+  "family": "b6"
+ },
+ {
+  "id": "lpj",
+  "name": "LP/J",
+  "aliases": [
+   "LPJ",
+   "LP mice"
+  ],
+  "jax": "000676",
+  "vrc": "",
+  "term": "LP/J mice",
+  "family": "inbred"
+ },
+ {
+  "id": "swrj",
+  "name": "SWR/J",
+  "aliases": [
+   "SWRJ",
+   "SWR"
+  ],
+  "jax": "000689",
+  "vrc": "",
+  "term": "SWR/J mice",
+  "family": "inbred"
+ },
+ {
+  "id": "pj",
+  "name": "P/J",
+  "aliases": [
+   "P小鼠"
+  ],
+  "jax": "000679",
+  "vrc": "",
+  "term": "P/J mice",
+  "family": "inbred"
+ },
+ {
+  "id": "bub",
+  "name": "BUB/BnJ",
+  "aliases": [
+   "BUB",
+   "BUBBn"
+  ],
+  "jax": "000653",
+  "vrc": "",
+  "term": "BUB/BnJ",
+  "family": "inbred"
+ },
+ {
+  "id": "c57br",
+  "name": "C57BR/cdJ",
+  "aliases": [
+   "C57BR",
+   "BR/cd"
+  ],
+  "jax": "000667",
+  "vrc": "",
+  "term": "C57BR/cdJ",
+  "family": "inbred"
+ },
+ {
+  "id": "riiis",
+  "name": "RIIIS/J",
+  "aliases": [
+   "RIIIS",
+   "R3J"
+  ],
+  "jax": "000683",
+  "vrc": "",
+  "term": "RIIIS/J",
+  "family": "inbred"
+ },
+ {
+  "id": "kkhl",
+  "name": "KK/HlJ",
+  "aliases": [
+   "KK/H1J",
+   "KKHl"
+  ],
+  "jax": "002106",
+  "vrc": "",
+  "term": "KK/HlJ",
+  "family": "met"
+ },
+ {
+  "id": "smj",
+  "name": "SM/J",
+  "aliases": [
+   "SMJ"
+  ],
+  "jax": "000687",
+  "vrc": "",
+  "term": "SM/J mice",
+  "family": "inbred"
+ },
+ {
+  "id": "nonlt",
+  "name": "NON/ShiLtJ",
+  "aliases": [
+   "NON/LtJ",
+   "NONShi"
+  ],
+  "jax": "002423",
+  "vrc": "",
+  "term": "NON/ShiLtJ",
+  "family": "inbred"
+ },
+ {
+  "id": "nodb",
+  "name": "NOD.B10Sn-H2ᵇ/J",
+  "aliases": [
+   "NOD.B10Sn-H2b/J",
+   "NOD.B10-H2b"
+  ],
+  "jax": "002591",
+  "vrc": "",
+  "term": "NOD.B10Sn-H2",
+  "family": "t1"
+ },
+ {
+  "id": "molf",
+  "name": "MOLF/EiJ",
+  "aliases": [
+   "MOLF"
+  ],
+  "jax": "000550",
+  "vrc": "",
+  "term": "MOLF/EiJ",
+  "family": "wild"
+ },
+ {
+  "id": "plj",
+  "name": "PL/J",
+  "aliases": [
+   "PLJ"
+  ],
+  "jax": "000680",
+  "vrc": "",
+  "term": "PL/J mice",
+  "family": "inbred"
+ },
+ {
+  "id": "c57l",
+  "name": "C57L/J",
+  "aliases": [
+   "C57L",
+   "C57LJ"
+  ],
+  "jax": "000668",
+  "vrc": "",
+  "term": "C57L/J mice",
+  "family": "inbred"
+ },
+ {
+  "id": "mrl",
+  "name": "MRL/MpJ",
+  "aliases": [
+   "MRL-MpJ"
+  ],
+  "jax": "000486",
+  "vrc": "",
+  "term": "MRL/MpJ",
+  "family": "inbred"
+ }
+]

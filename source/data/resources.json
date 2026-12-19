@@ -1,0 +1,136 @@
+[
+ {
+  "name": "国家遗传工程小鼠资源库",
+  "group": "国内资源",
+  "note": "南京大学。按基因或品系检查资源编号、保存形式与共享条款。",
+  "url": "https://nrcmm.nju.edu.cn/"
+ },
+ {
+  "name": "国家啮齿类实验动物资源库",
+  "group": "国内资源",
+  "note": "中国药品检定研究院资源库简介。可核对标准种源、保存形式和品系命名。",
+  "url": "https://nrla.nidc.org.cn/nrla/zykjj/zykjs/index.html"
+ },
+ {
+  "name": "国家鼠和兔类实验动物资源库",
+  "group": "国内资源",
+  "note": "查看资源库简介、种质保存和共享服务。可从站内资源目录继续查询。",
+  "url": "https://www.nrllarc.cn/index/about/introduce.html"
+ },
+ {
+  "name": "IMSR 国际小鼠品系资源库",
+  "group": "跨库检索",
+  "note": "按品系名查询参与机构。区分活体、精子、胚胎和细胞资源。",
+  "url": "https://www.findmice.org/"
+ },
+ {
+  "name": "IMSR 参与机构与报告",
+  "group": "跨库检索",
+  "note": "核对资源库清单、最近更新时间和覆盖范围。资源库收录不等于商业现货。",
+  "url": "https://www.findmice.org/repository"
+ },
+ {
+  "name": "MGI 小鼠基因组信息",
+  "group": "遗传与表型",
+  "note": "核查基因型、等位基因、疾病关联和标准符号。",
+  "url": "https://www.informatics.jax.org/"
+ },
+ {
+  "name": "Mouse Phenome Database",
+  "group": "遗传与表型",
+  "note": "查询品系、性别和年龄对应的表型原始项目与统计数据。",
+  "url": "https://phenome.jax.org/"
+ },
+ {
+  "name": "IMPC 国际小鼠表型联盟",
+  "group": "遗传与表型",
+  "note": "基因与表型关联。查阅基因、背景、中心及测量条件。",
+  "url": "https://www.mousephenotype.org/"
+ },
+ {
+  "name": "MMRRC 美国突变小鼠资源与研究中心",
+  "group": "国际资源",
+  "note": "核实保藏机构、资源状态与获取条件。",
+  "url": "https://www.mmrrc.org/"
+ },
+ {
+  "name": "RIKEN BRC 日本理研",
+  "group": "国际资源",
+  "note": "日本理化学研究所实验动物部主页。查询具体保藏品系时，可到 IMSR 机构目录查找 RIKEN BRC 或 RBRC。",
+  "url": "https://www.riken.jp/en/research/labs/brc/exp_anim/",
+  "urlLabel": "理研实验动物部",
+  "fallbackUrl": "https://www.findmice.org/repository",
+  "fallbackLabel": "IMSR 机构目录"
+ },
+ {
+  "name": "EMMA / INFRAFRONTIER",
+  "group": "国际资源",
+  "note": "欧洲突变小鼠档案。官网在部分网络可能超时，备用目录中请查找 EMMA。",
+  "url": "https://www.infrafrontier.eu/",
+  "fallbackUrl": "https://www.findmice.org/repository",
+  "fallbackLabel": "IMSR 机构目录"
+ },
+ {
+  "name": "CARD 熊本大学",
+  "group": "国际资源",
+  "note": "实验小鼠品系的保藏和资源分发。",
+  "url": "https://cardmice.com/rbase/"
+ },
+ {
+  "name": "MGI 命名规则",
+  "group": "遗传与表型",
+  "note": "了解近交系、同类系、亚系和杂交一代的命名差异。",
+  "url": "https://informatics.jax.org/mgihome/nomen/2022_strains.shtml"
+ },
+ {
+  "name": "JAX 遗传背景与漂变",
+  "group": "遗传与表型",
+  "note": "解释遗传背景、种源更新和亚系差异。",
+  "url": "https://www.jax.org/jax-mice-and-services/customer-support/technical-support/strain-background-and-genetic-drift"
+ },
+ {
+  "name": "NC3Rs 实验设计助手",
+  "group": "设计与福利",
+  "note": "检查实验单位、随机化、盲法和样本量。",
+  "url": "https://eda.nc3rs.org.uk/about"
+ },
+ {
+  "name": "ARRIVE 2.0",
+  "group": "设计与福利",
+  "note": "核对动物来源、性别、周龄、环境与统计报告要素。",
+  "url": "https://arriveguidelines.org/arrive-guidelines"
+ },
+ {
+  "name": "NC3Rs 小鼠饲养与福利",
+  "group": "设计与福利",
+  "note": "查阅社交需求、垫料、筑巢和环境丰富化证据。",
+  "url": "https://nc3rs.org.uk/3rs-resource-library/housing-and-husbandry-mouse"
+ },
+ {
+  "name": "JAX 繁育群规划",
+  "group": "设计与福利",
+  "note": "常见时间范围及需考虑的繁育变异。",
+  "url": "https://www.jax.org/jax-mice-and-services/customer-support/technical-support/breeding-and-husbandry-support/colony-planning"
+ },
+ {
+  "name": "JAX 对照选择",
+  "group": "设计与福利",
+  "note": "按遗传背景和实验问题核对对照来源。",
+  "url": "https://www.jax.org/jax-mice-and-services/customer-support/technical-support/breeding-and-husbandry-support/considerations-for-choosing-controls"
+ },
+ {
+  "name": "PubMed",
+  "group": "文献",
+  "note": "查论文题录、摘要和关联全文。",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/"
+ },
+ {
+  "name": "Europe PMC",
+  "group": "文献",
+  "note": "Europe PMC 首页限制直接访问。此链接打开官方检索指南，可另用 PubMed 核对题录。",
+  "url": "https://www.ebi.ac.uk/training/online/courses/europepmc-quick-tour/searching-and-visualising-data/",
+  "urlLabel": "EMBL-EBI 检索指南",
+  "fallbackUrl": "https://pubmed.ncbi.nlm.nih.gov/",
+  "fallbackLabel": "PubMed 题录检索"
+ }
+]

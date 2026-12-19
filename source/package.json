@@ -1,0 +1,14 @@
+{
+  "name": "mousehome-build",
+  "version": "0.1.13",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "lucide-react": "0.577.0",
+    "parse5": "7.3.0",
+    "react": "19.2.3",
+    "unpdf": "3.1.0"
+  }
+}

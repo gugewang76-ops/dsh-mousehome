@@ -1,0 +1,269 @@
+[
+ {
+  "id": "vr",
+  "name": "维通利华",
+  "full": "北京维通利华实验动物技术有限公司",
+  "region": "CN",
+  "currency": "CNY",
+  "url": "https://www.vitalriver.com/rm-price.html",
+  "note": "各型号页面提供 2026 年规格。2027 年手册自 1 月 1 日生效。包装、运输、检疫、税费等另核。"
+ },
+ {
+  "id": "cavens",
+  "name": "卡文斯",
+  "full": "常州卡文斯实验动物有限公司",
+  "region": "CN",
+  "currency": "CNY",
+  "url": "https://kjj.changzhou.gov.cn/html/kjj/2020/KFDAIMEC_0422/36926.html",
+  "note": "2026 年指导价快照。原站证书校验失败，链接为常州市科技局的企业介绍。请向厂商核对价格。",
+  "urlLabel": "核对厂商",
+  "sourceTitle": "卡文斯 2026 年实验动物报价表",
+  "sourceNote": "历史快照。原价表证书校验失败，常州市科技局页面只核对单位身份，不证明价格。"
+ },
+ {
+  "id": "lncs",
+  "name": "辽宁长生",
+  "full": "辽宁长生生物技术股份有限公司",
+  "region": "CN",
+  "currency": "CNY",
+  "url": "https://benxi.gov.cn/xw/jjfz/content_665633",
+  "note": "商品页无内容，标价快照未注明有效期。链接为本溪市政府的企业报道。请按货号核价。",
+  "urlLabel": "核对厂商",
+  "sourceTitle": "辽宁长生商品页快照（有效期未标）",
+  "sourceNote": "原商品页返回空内容。本溪市政府页面仅用于核对厂商，价格请按货号复核。",
+  "fallbackUrl": "https://www.lnutcm.edu.cn/info/1033/42741.htm",
+  "fallbackLabel": "辽宁中医药大学合作介绍"
+ },
+ {
+  "id": "gpt",
+  "name": "集萃药康",
+  "full": "江苏集萃药康生物科技股份有限公司",
+  "region": "CN",
+  "currency": "CNY",
+  "url": "https://cn.gempharmatech.com/service/product_onelevel_5846834.html",
+  "note": "官网可核对品系和编号。院校托管的区域价目资料单列，不作厂商网站现价。"
+ },
+ {
+  "id": "smo",
+  "name": "南模生物",
+  "full": "上海南方模式生物科技股份有限公司",
+  "region": "CN",
+  "currency": "CNY",
+  "url": "https://www.modelorg.com/Conventional.html",
+  "note": "常规小鼠与模式动物。按完整品系名、货号和供货形式询价。"
+ },
+ {
+  "id": "spf",
+  "name": "斯贝福",
+  "full": "斯贝福（北京）生物技术有限公司",
+  "region": "CN",
+  "currency": "CNY",
+  "url": "https://www.spfbiotech.com/product/list/8?classes=529162076689541,529162337092310",
+  "note": "封闭群与近交系。可索取所选屏障的近期健康报告。"
+ },
+ {
+  "id": "slac",
+  "name": "上海斯莱克",
+  "full": "上海斯莱克实验动物有限责任公司",
+  "region": "CN",
+  "currency": "CNY",
+  "url": "https://mouserc.fudan.edu.cn/cms/17036.html",
+  "note": "原厂页面暂不可用，链接为复旦大学教育部实验小鼠资源库的单位介绍。品系、授权和报价请另核对。",
+  "urlLabel": "核对单位",
+  "sourceTitle": "上海斯莱克产品目录",
+  "sourceNote": "原产品页暂不可用。复旦大学的资源库仅用于确认单位信息。"
+ },
+ {
+  "id": "bio",
+  "name": "百奥赛图",
+  "full": "百奥赛图（北京）医药科技股份有限公司",
+  "region": "CN",
+  "currency": "CNY",
+  "url": "https://biocytogen.com.cn/disease-mouse-models",
+  "note": "疾病模型、免疫缺陷及其他模型。确认用途和授权条件。"
+ },
+ {
+  "id": "cya",
+  "name": "赛业生物",
+  "full": "Cyagen",
+  "region": "CN",
+  "currency": "CNY",
+  "url": "https://www.cyagen.com/us/en/",
+  "note": "品系目录与服务入口。区域站点、货号、交货形式和价格以回复为准。"
+ },
+ {
+  "id": "hfk",
+  "name": "北京华阜康",
+  "full": "北京华阜康生物科技股份有限公司",
+  "region": "CN",
+  "currency": "CNY",
+  "url": "https://kw.beijing.gov.cn/zwgk/zfxxgk/fdzdgknr/sgs/gsxx/202506/t20250626_4126684.html",
+  "note": "北京市主管部门生产许可变更公示，只作机构线索。未据此认定当前库存或报价。"
+ },
+ {
+  "id": "gdjd",
+  "name": "广东斯嘉景达",
+  "full": "广东斯嘉景达生物科技有限公司",
+  "region": "CN",
+  "currency": "CNY",
+  "url": "https://www.polyu-cafsz.com/uploadfiles/2026/02/20260211170538593.pdf#page=13",
+  "note": "院校托管的供应方价表。年份、供货范围和运费须向供方核实，默认查价时不包含。"
+ },
+ {
+  "id": "bst",
+  "name": "百试通",
+  "full": "珠海百试通生物科技有限公司",
+  "region": "CN",
+  "currency": "CNY",
+  "url": "https://www.polyu-cafsz.com/uploadfiles/2026/02/20260211170538593.pdf#page=15",
+  "note": "院校托管的供应方价表。年份、供货范围和运费须向供方核实，默认查价时不包含。"
+ },
+ {
+  "id": "jax",
+  "name": "JAX",
+  "full": "The Jackson Laboratory",
+  "region": "US-CA",
+  "currency": "USD",
+  "url": "https://www.jax.org/pricelist",
+  "note": "按美加和国际分别核价。区分商业与非营利客户、基因型和性别。价表可变，部分品系涉及授权。"
+ },
+ {
+  "id": "jaxjp",
+  "name": "JAX 日本",
+  "full": "The Jackson Laboratory Japan",
+  "region": "JP",
+  "currency": "JPY",
+  "url": "https://anytime.jax.or.jp/",
+  "note": "日本国内生产目录。按周龄选项读取标准价，运输费用另核。零值选项不计价。"
+ },
+ {
+  "id": "jan",
+  "name": "Janvier Labs",
+  "full": "JANVIER LABS",
+  "region": "NORD",
+  "currency": "EUR",
+  "url": "https://janvier-labs.com/wp-content/uploads/Janvier-Labs-2026-Price-Catalog-Nordics.pdf",
+  "note": "2026 年北欧目录。保留 Rj 后缀。若官网连接失败，备用文献检索仅供核对名称，价格请另询厂商。",
+  "fallbackUrl": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Janvier+Labs%22+AND+mice",
+  "fallbackLabel": "PubMed 文献线索"
+ },
+ {
+  "id": "tac",
+  "name": "Taconic",
+  "full": "Taconic Biosciences",
+  "region": "US-CA",
+  "currency": "USD",
+  "url": "https://www.taconic.com/products/mouse-rat/standard-strains-and-stocks/black-6-b6ntac",
+  "note": "按设施、亚系和微生物状态询价。"
+ },
+ {
+  "id": "crl",
+  "name": "Charles River",
+  "full": "Charles River Laboratories",
+  "region": "US-CA",
+  "currency": "USD",
+  "url": "https://emodels.criver.com/product/027",
+  "note": "厂商 eModels 的 C57BL/6 产品示例。核对具体亚系与地区，不能据此推定其他商品可订或现价。",
+  "urlLabel": "官方产品示例",
+  "fallbackUrl": "https://assets.www.criver.com/storage-account-container/resources/C57BL6MouseModelInformationSheet.pdf",
+  "fallbackLabel": "C57BL/6 厂商资料 PDF"
+ },
+ {
+  "id": "inotiv",
+  "name": "Inotiv",
+  "full": "Inotiv 研究模型",
+  "region": "US-CA",
+  "currency": "USD",
+  "url": "https://www.inotiv.com/research-model/c57bl-6jrcchsd",
+  "note": "Hsd 亚系须核实种源、供应地区和当前供货状态。"
+ },
+ {
+  "id": "clea",
+  "name": "CLEA Japan",
+  "full": "日本クレア株式会社",
+  "region": "JP",
+  "currency": "JPY",
+  "url": "https://www.clea-japan.com/en/products/inbred/item_a0420",
+  "note": "Jcl 亚系资料，按周龄、性别询价。"
+ },
+ {
+  "id": "slc",
+  "name": "Japan SLC",
+  "full": "日本エスエルシー株式会社",
+  "region": "JP",
+  "currency": "JPY",
+  "url": "https://www.jslc.co.jp/animals/",
+  "note": "Slc 亚系、老龄小鼠和其他实验动物。请核对物种。"
+ },
+ {
+  "id": "geno",
+  "name": "genOway",
+  "full": "genOway",
+  "region": "EU",
+  "currency": "EUR",
+  "url": "https://www.genoway.com/product/catalog/hsa-fcrn",
+  "note": "官方目录中的模型示例。另有 Taconic 的合作目录，覆盖范围及授权须分别核对。",
+  "fallbackUrl": "https://www.taconic.com/products/mouse-rat/gems/genoway-humanized-mouse-models",
+  "fallbackLabel": "Taconic 合作目录"
+ },
+ {
+  "id": "hmc26",
+  "name": "杭州医学院",
+  "full": "杭州医学院实验动物中心",
+  "region": "CN",
+  "currency": "CNY",
+  "url": "https://sydwzx.hmc.edu.cn/sfbz/xwsfbz/202604/t20260421_7278112.shtml",
+  "note": "校外价，2026-04-21 公示。只列常用规格，亚系与性别另询。",
+  "organization": "university"
+ },
+ {
+  "id": "scu",
+  "name": "四川大学",
+  "full": "四川大学实验动物中心",
+  "region": "CN",
+  "currency": "CNY",
+  "url": "https://sydw.scu.edu.cn/dwdg.htm",
+  "note": "校方自繁动物按周龄分段。校内外适用范围和生效日期未在该表列明。",
+  "organization": "university"
+ },
+ {
+  "id": "tsinghua",
+  "name": "清华大学",
+  "full": "清华大学实验动物中心",
+  "region": "CN",
+  "currency": "CNY",
+  "url": "https://www.larc.tsinghua.edu.cn/post/823",
+  "note": "仅供清华校内教学科研用户按校方条件核对。请查授权与使用范围。",
+  "organization": "university"
+ },
+ {
+  "id": "zju26",
+  "name": "浙江大学",
+  "full": "浙江大学实验动物中心 · 疾病模拟与模式动物平台",
+  "region": "CN",
+  "currency": "CNY",
+  "url": "https://www.lac.zju.edu.cn/cms/listProduct?productTypeId=ANIMAL_BUY",
+  "note": "平台公示价，采购资格和供货范围由平台确认。C57 的亚系未标。",
+  "organization": "university"
+ },
+ {
+  "id": "sysu",
+  "name": "中山大学",
+  "full": "中山大学实验动物中心",
+  "region": "CN",
+  "currency": "CNY",
+  "url": "https://lac-sz.sysu.edu.cn/article/636",
+  "note": "2026 年公示。本版仅整理校外、不限性别的条目。分段价格的边界需确认。",
+  "organization": "university"
+ },
+ {
+  "id": "gzucm",
+  "name": "广州中医药大学",
+  "full": "广州中医药大学动物实验中心",
+  "region": "CN",
+  "currency": "CNY",
+  "url": "https://lac.gzucm.edu.cn/info/1091/1691.htm",
+  "note": "2025 年校外价，仅作历史参考。以最新公告为准。",
+  "organization": "university"
+ }
+]
