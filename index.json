@@ -1,0 +1,71 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "实验小鼠之家 · 作者索引",
+    "en": "MouseHome · Author index"
+  },
+  "description": {
+    "zh": "由 gugewang76-ops 发布的实验小鼠之家公开版。",
+    "en": "Public releases of MouseHome by gugewang76-ops."
+  },
+  "metadata": {
+    "categories": {
+      "tools": {
+        "title": {
+          "zh": "工具与能力",
+          "en": "Tools"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-mousehome",
+      "title": {
+        "zh": "实验小鼠之家",
+        "en": "MouseHome"
+      },
+      "description": {
+        "zh": "对比实验小鼠品系与文献，核对供应商官网报价、导出核价单，估算常规繁育需求。",
+        "en": "Compare laboratory mouse strains and references, check public supplier prices, export quote sheets and estimate routine colony needs."
+      },
+      "keywords": [
+        "实验小鼠",
+        "实验鼠",
+        "小鼠之家",
+        "小鼠品系",
+        "动物模型",
+        "查价",
+        "比价",
+        "文献",
+        "繁育",
+        "MouseHome",
+        "laboratory mice",
+        "mouse strains"
+      ],
+      "author": "gugewang76-ops",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA5NiIgZmlsbD0ibm9uZSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InNreSIgeDE9IjE2IiB5MT0iMyIgeDI9Ijc5IiB5Mj0iOTIiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agc3RvcC1jb2xvcj0iIzU2QjlGRiIvPjxzdG9wIG9mZnNldD0iLjU1IiBzdG9wLWNvbG9yPSIjMjk3QUVDIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTI1M0MyIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB4PSIyIiB5PSIyIiB3aWR0aD0iOTIiIGhlaWdodD0iOTIiIHJ4PSIyNiIgZmlsbD0idXJsKCNza3kpIi8+CiAgPHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjkwIiBoZWlnaHQ9IjkwIiByeD0iMjUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xOCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHBhdGggZD0iTTE3IDQyIDQzIDIwcTUtNCAxMCAwbDI2IDIyIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjYuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTY2IDYyYzE0LTcgMTggOSA3IDEyLTkgMi0yMyAwLTM0IDEiIHN0cm9rZT0iI0FGRThGRiIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yMiA2MmMzLTUgOS05IDEzLTEwLTUtMTcgMTgtMTggMTgtNSAxOC0yIDI0IDIzIDcgMjNIMzJjLTktMS0xMy01LTEwLThaIiBmaWxsPSJ3aGl0ZSIvPgogIDxjaXJjbGUgY3g9IjQ0IiBjeT0iNDgiIHI9IjYuNSIgZmlsbD0iIzg2QzZGQyIvPgogIDxjaXJjbGUgY3g9IjM0IiBjeT0iNTkiIHI9IjIuOCIgZmlsbD0iIzE1NDc5MCIvPgogIDxjaXJjbGUgY3g9IjIyIiBjeT0iNjQiIHI9IjIuNSIgZmlsbD0iI0M0RURGRiIvPgo8L3N2Zz4K",
+      "homepage": "https://github.com/gugewang76-ops/dsh-mousehome#readme",
+      "repository": {
+        "url": "https://github.com/gugewang76-ops/dsh-mousehome"
+      },
+      "metadata": {
+        "category": "tools"
+      },
+      "versions": [
+        {
+          "version": "0.1.13",
+          "publishTimestamp": 1797688266,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/gugewang76-ops/dsh-mousehome",
+            "commit": "740f34e941b2e1f6ca7c912d42b8d21fe1fc0742"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.3 <0.4.0"
+          }
+        }
+      ]
+    }
+  ]
+}

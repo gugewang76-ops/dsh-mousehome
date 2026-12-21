@@ -14,6 +14,21 @@ MouseHome is a DeepSeek Harness community plugin for comparing laboratory mouse 
 
 适用于带 Web 工作区的 DSH 0.3 系列，从 0.3.0-rc.3 起。已打包运行文件，无需另行构建或为插件配置密钥。使用对话功能时，宿主需已配置模型。
 
+### 在桌面版「发现」中安装
+
+1. 打开「插件」。看不到「发现」时，在「已安装」页的「实验性插件」下启用「自定义插件索引」。
+2. 打开「发现」，点击「添加索引源」。已有其他索引时，打开左侧索引菜单，选择「管理索引源」，添加下方地址。
+3. 选择「实验小鼠之家 · 作者索引」，搜索「实验小鼠之家」或 `dsh-mousehome`。安装前核对仓库为 `gugewang76-ops/dsh-mousehome`，版本为 `0.1.13`，提交以 `740f34e9` 开头。
+4. 点击「安装」并按提示启用。在侧栏或「更多」打开「实验小鼠之家」。
+
+```text
+https://raw.githubusercontent.com/gugewang76-ops/dsh-mousehome/main/index.json
+```
+
+This author-maintained index lists MouseHome only. In **Plugins → Discover**, add the URL above and search for `dsh-mousehome`. Enable **Custom plugin index** under experimental plugins if Discover is hidden.
+
+### 其他安装方式
+
 在支持自定义来源的插件管理界面，可使用下方安装包地址。安装后在侧栏或「更多」中打开「实验小鼠之家」。如已装有同名版本，先导出当前面板的个人记录，再切换版本。
 
 ```text
