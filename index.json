@@ -55,11 +55,9 @@
       "versions": [
         {
           "version": "0.1.13",
-          "publishTimestamp": 1797688266,
+          "publishTimestamp": 1797819918,
           "source": {
-            "type": "git",
-            "url": "https://github.com/gugewang76-ops/dsh-mousehome",
-            "commit": "740f34e941b2e1f6ca7c912d42b8d21fe1fc0742"
+            "type": "npm"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.3 <0.4.0"
