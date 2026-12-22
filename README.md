@@ -16,16 +16,26 @@ MouseHome is a DeepSeek Harness community plugin for comparing laboratory mouse 
 
 ### 在桌面版「发现」中安装
 
-1. 打开「插件」。看不到「发现」时，在「已安装」页的「实验性插件」下启用「自定义插件索引」。
-2. 打开「发现」，点击「添加索引源」。已有其他索引时，打开左侧索引菜单，选择「管理索引源」，添加下方地址。
-3. 选择「实验小鼠之家 · 作者索引」，搜索「实验小鼠之家」或 `dsh-mousehome`。安装前核对来源为 npm，包名与版本为 [`dsh-mousehome@0.1.13`](https://www.npmjs.com/package/dsh-mousehome/v/0.1.13)。
+已经添加 **Awesome DSH Plugin 插件精选** 的用户，可直接在「插件 → 发现」里选中该索引，搜索 **实验小鼠之家** 或 `dsh-mousehome`。若搜不到，请先点右上角的「刷新」。
+
+首次使用「发现」时，按下列步骤操作。
+
+1. 打开「插件」。看不到「发现」时，在「已安装 → 实验性插件」里启用「自定义插件索引」。
+2. 在「发现」中点「添加索引源」，粘贴下方社区索引地址。已有其他来源时，从左侧索引菜单进入「管理索引源」。
+3. 搜索「实验小鼠之家」，打开 [`gugewang76-ops/dsh-mousehome`](https://awesome-dsh-plugin.com/zh/p/gugewang76-ops/dsh-mousehome/)。核对 npm 软件包为 [`dsh-mousehome@0.1.13`](https://www.npmjs.com/package/dsh-mousehome/v/0.1.13)。
 4. 点击「安装」并按提示启用。在侧栏或「更多」打开「实验小鼠之家」。
+
+```text
+https://awesome-dsh-plugin.com/index.json
+```
+
+社区索引加载失败时，可改用 [jsDelivr 镜像](https://cdn.jsdelivr.net/npm/dsh-plugin-catalog/index.json)。只想浏览本插件时，可使用下方「实验小鼠之家 · 作者索引」。选一个来源即可。
 
 ```text
 https://raw.githubusercontent.com/gugewang76-ops/dsh-mousehome/main/index.json
 ```
 
-This author-maintained index lists MouseHome only. In **Plugins → Discover**, add the URL above and search for `dsh-mousehome`. Enable **Custom plugin index** under experimental plugins if Discover is hidden.
+In **Plugins → Discover**, select **Awesome DSH Plugin** and search for `dsh-mousehome`. If Discover is hidden, enable **Custom plugin index** under experimental plugins. To add a source, use the first URL for the community catalog or the second for MouseHome alone.
 
 没有「发现」时，也可以点「添加插件」并输入 `dsh-mousehome@0.1.13`。使用命令行时，可运行 `dsh plugin --profile web add dsh-mousehome@0.1.13` 安装到 Web 配置。
 
