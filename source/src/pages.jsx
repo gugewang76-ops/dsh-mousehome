@@ -1,41 +1,10 @@
 import React,{useMemo,useState} from 'react'
 import {ArrowRight,ArrowLeft,Plus,Download,X,ChevronRight,BookOpen,Landmark,Compass,Search,Check,Layers3,MessageSquarePlus,Info,ShieldCheck,Camera,CalendarRange} from 'lucide-react'
-import {recommend,examples,topics,goalDraft} from './guide.js'
+import {reviewed} from './reading.js'
 import {key,restricted,scopeMessage} from './scope.js'
 import {stats,checked,isTrial,index,markets,resources,vendors,stockLinks,curated,vendorSummary,notes,priceRows,general,photos} from './catalog.js'
 import {suppliersCSV,comparisonsCSV,download} from './exports.js'
 import {useApp,PanelTitle,Link,Alternative,Empty,SearchBox,Notice,Badge,AddCompare,Subnav,Facts,fmt,Helix} from './widgets.jsx'
-export function Guidance(){
- const {s,set,open,go,compose}=useApp()
- const analysis=useMemo(()=>{if(!s.asked)return null;try{return recommend(s.asked)}catch(e){return {error:e.message}}},[s.asked])
- const ask=goal=>set({goal,asked:goal.trim()})
- return <div className="mh-stack">
- <PanelTitle title="按研究目标选鼠" text="描述主要终点，查看候选品系、选择依据和对照要求。"/>
- <section className="mh-card mh-prompt"><Helix/>
- <form onSubmit={e=>{e.preventDefault();ask(s.goal)}}><SearchBox value={s.goal} label="研究目标" max={400} onChange={goal=>set({goal,asked:''})} placeholder="例如，比较高脂饮食下的胰岛素抵抗"/>
- <button className="primary" disabled={!s.goal.trim()} type="submit"><Compass/>筛选候选</button></form>
- <div className="mh-actions"><small>试试</small>{examples.map(ex=><button key={ex} className="chip" aria-pressed={s.asked===ex} onClick={()=>ask(ex)}>{ex}</button>)}</div>
- {compose&&analysis&&!analysis.error&&!restricted(s.goal)&&<div className="mh-actions mh-draft-row">
-  <button type="button" className="mh-compose" onClick={()=>compose(goalDraft(s.asked))}><MessageSquarePlus/>将目标带到 DSH 对话</button>
-  <small>先生成草稿，确认后再发送。默认只查插件资料。</small>
- </div>}
- </section>
- {analysis?.error||restricted(s.goal)?<Notice warn>{analysis?.error||scopeMessage}</Notice>:analysis?<><Notice warn={!analysis.matches.length}>{analysis.prompt}</Notice>
- {analysis.topics.map(t=><section key={t.name} className="mh-card mh-pad"><h3>{t.name}</h3><Facts items={[['选择依据',t.reason],['对照核实',t.control],['进一步确认',t.more]]}/></section>)}
- {!!analysis.matches.length&&<>
- <div className="mh-row"><h3>可进一步核对的条目 · {analysis.matches.length}</h3><button onClick={()=>go('compare')}>对比已选 {s.compare.length} 项<ArrowRight/></button></div>
- <div className="mh-two">{analysis.matches.map(m=>{
-  const r=index.get(m.id)
-  return <article key={m.id} className="mh-card mh-pad mh-match"><div className="mh-row"><h3>{r.name}</h3><Badge tone={m.role==='候选'?'accent':'gold'}>{m.role}</Badge></div>
-   <small>{r.type} · {m.reasons.join(' / ')}</small>
-   <p>{r.genetics}</p><p className="muted">{r.caution}</p>
-   <div className="mh-actions"><button className="soft" onClick={()=>open(r.id)}>看图鉴<ArrowRight/></button><AddCompare x={r}/><button className="bare" onClick={()=>open(r.id,'plan',{form:{...s.form,strain:r.id,goal:s.asked}})}>排期<CalendarRange/></button></div>
-  </article>
- })}</div></>}
- </>:<section className="mh-card mh-pad mh-stack"><h3>研究方向</h3><div className="mh-topic-list">{topics.map(t=><button key={t.code} onClick={()=>ask(t.name)}>{t.name}<ChevronRight/></button>)}</div></section>}
- <small>离线规则按明确的研究终点匹配，结果没有效力排名。请勿输入可识别项目或个人的信息。仅限常规非感染性研究。</small>
- </div>
-}
 const comparators=[
  ['类型',x=>x.type],['货号',x=>x.jax?'JAX #'+x.jax:x.vrc?'维通利华 '+x.vrc:stockLinks(x)[0]?.sku||'原页核对'],
  ['遗传背景',x=>x.genetics],['免疫背景',x=>x.immune],['研究方向',x=>x.applications.join('、')],['注意事项',x=>x.caution],
@@ -89,15 +58,16 @@ export function Library(){
 export function About(){
  const {go}=useApp()
  return <div className="mh-stack">
- <PanelTitle title="使用说明与数据范围" text={'MouseHome 0.1.13 · '+'公开目录版'+' · 数据核对日 '+checked}><button onClick={()=>go('catalog')}><ArrowLeft/>返回图鉴</button></PanelTitle>
+ <PanelTitle title="使用说明与数据范围" text={'MouseHome 0.2.0 · 公开目录版'+' · 图鉴 '+checked+' · 知识与实验 '+reviewed}><button onClick={()=>go('catalog')}><ArrowLeft/>返回图鉴</button></PanelTitle>
  <div className="mh-card mh-totals">{[[stats.profiles,'参考条目'],isTrial?[stats.jaxStocks,'JAX 目录货号']:[stats.life,'有寿命资料'],isTrial?[stats.list,'厂商标价规格']:[stats.h2,'H2 资料'],[stats.publications,'论文与链接去重'],[stats.vendors,'供应方线索'],[stats.resources,'资源入口']].map(([n,t])=><div key={t}><strong>{fmt(n)}</strong><small>{t}</small></div>)}</div>
  <section className="mh-card mh-pad mh-stack">
  <h3>从这里开始</h3>
  <Facts items={[
- ['选鼠','从图鉴查全名、别名、货号或 RRID。也可在目标选鼠页输入研究终点，选 2–3 个候选横向比较。'],
+ ['选鼠','输入研究问题、测量项目或细胞系。查看候选条件、实验介绍与注意事项，再选 2–3 个候选比较。'],
+ ['小鼠知识','按词检索饲养、繁育、福利和设计文章，或打开实验索引。核对项只在当前插件会话中保留。'],
  ['查价','在 DSH 的「官方实时价」里按企业、周龄和性别查询官网。未查到的标为需询价，可复制联系方式或下载询价稿。国内通讯录核对于 2026-12-19。点击「预算」加入草稿，或导出含联系资料的核价单。'],
  ['排期','先选择品系，录入已有数量、目标周龄、日期与本中心的历史表现。界面初值为示例，不能作为指导参数。'],
- ['对话','在 DSH 对话中调用 mousehome 技能。例如「比较 B6J 和 B6N 的代谢研究背景，列出论文出处」。图鉴检索无需模型。']
+ ['对话','在 DSH 对话中调用 mousehome 技能。例如「比较 B6J 和 B6N 的代谢研究背景，列出论文出处」。']
  ]}/>
  <h3>资料边界</h3>
  <Facts items={[

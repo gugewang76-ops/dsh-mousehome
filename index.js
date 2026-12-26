@@ -1,6 +1,6 @@
 import {readFileSync} from 'node:fs'
 import {fileURLToPath} from 'node:url'
-import {definitions,officialRoute} from './lib/server.js?mousehome=0.1.13'
+import {definitions,officialRoute} from './lib/server.js?mousehome=0.2.0'
 
 export const name='mousehome'
 export const inject=['tools','skills']

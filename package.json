@@ -1,8 +1,8 @@
 {
   "name": "dsh-mousehome",
-  "version": "0.1.13",
+  "version": "0.2.0",
   "type": "module",
-  "description": "实验小鼠之家 · Compare laboratory mouse strains, check papers and public supplier prices, and estimate routine colony needs in DeepSeek Harness.",
+  "description": "实验小鼠之家 · Explore mouse strains, husbandry and study design, compare supplier prices and review sources in DeepSeek Harness.",
   "license": "UNLICENSED",
   "keywords": [
     "dsh-plugin",
@@ -13,7 +13,13 @@
     "实验小鼠",
     "小鼠品系",
     "mousehome",
-    "supplier-quotes"
+    "supplier-quotes",
+    "小鼠知识",
+    "实验设计",
+    "目标选鼠",
+    "实验周期",
+    "mouse-husbandry",
+    "study-design"
   ],
   "main": "./index.js",
   "exports": {

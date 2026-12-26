@@ -1,5 +1,7 @@
 import { stats,checked,notes,index,resolve,find,summaryOf,sampleOf,priceRows,vendors,markets,stockLinks,resources,papersLabel,paperUrl,general,refs,vendorSummary,evidenceOptions } from './catalog.js'
-import { recommend } from './guide.js'
+import { recommend,experimentsFor,studyPreview } from './guide.js'
+import { lessonsFor,lessonPreview } from './knowledge.js'
+import { reviewed } from './reading.js'
 import { plan,fieldDefs,sexes,rollingOptions } from './planner.js'
 import { key,guard } from './scope.js'
 import {officialQuotes} from './quote-engine.js'
@@ -94,7 +96,7 @@ define('lookup','用 query 传品系名、图鉴 id 或 RRID。按实验小鼠�
  return {...result,detail:row?sampleOf(row):undefined,general:row?.curated?{scope:'以下为物种层面参考，不得替代品系数据。',...general,refs}:undefined,
   coverage:stats,notice:[notes.availability,notes.evidence],prompt:!matches.length?'未匹配当前条件，请核对筛选、货号或查询 IMSR。':!row?'按 ID 查看详情。比较前应核对亚系和来源。':undefined}
 })
-define('recommend','从常规非感染性的小鼠研究目标筛选候选。默认只用插件数据，不自动请求外部页面。提供匹配依据、局限、核对问题和对照建议。不要用于感染、病原体、毒素或高风险研究。',object({goal},['goal']),a=>recommend(a.goal))
+define('recommend','从常规非感染性的小鼠研究目标筛选候选。默认只用插件数据，不自动请求外部页面。识别自然语言、细胞系与观察指标。返回候选条件、实验介绍、预计实验周期及起止条件、设计、对照、非预期结果与核对项、参考链接。不要用于感染、病原体、毒素或高风险研究。',object({goal},['goal']),a=>recommend(a.goal))
 define('prices','查实验小鼠官方实时报价用 {"strain":"b6j","region":"CN","weeks":8,"sex":"雌","live":true}。默认市场中国大陆，企业可用 vr、lncs、bst 或公司名。实时取官网，逐家列金额或需询价、来源网址、官网更新日和查询时间。需询价时请列 inquiry 内的入口、电话、邮箱及限制，勿发送询价。年份不指定可含有效期未标页。US-CA 是美加。只查本地、禁止联网或查历史时 live=false，不作现价。',object({
  live:{type:'boolean',description:'明确需要官网核价时设为 true。false 或省略只查本地快照，不访问网络。'},
  grade:text('可选，精确等级，如 SPF、VAF/SPF、Elite/SPF。',45),
@@ -107,17 +109,24 @@ define('prices','查实验小鼠官方实时报价用 {"strain":"b6j","region":"
  const row=resolve(a.strain)
  const prices=priceRows(row,a)
  return {mode:'snapshot',name:row.name,...page(prices,a),suppliers:stockLinks(row).filter(r=>(!a.vendor||a.vendor===r.v)&&(!a.region||a.region===vendors.find(v=>v.id===r.v)?.region||a.region==='INTL'&&r.v==='jax')&&(a.includeCampus||r.kind!=='campus')).slice(0,10).map(o=>({...o,vendor:vendors.find(v=>v.id===o.v)?.name})),
-  markets,notice:'仅为本地快照，未实时核价。查询官网请明确设置 live=true。'+notes.price+' 如有 sourceTitle，金额来自所列快照。url 是身份核对入口，不能作为报价凭证，备用入口也不能核价。单位为每只原币。有效期未标的、未来的、院校参考的分别标记。核实完整基因型和对照角色。',action:prices.length?undefined:'未匹配有效规格，请确认过滤条件或向供方询价，不得将空值计作零。'}
+  markets,notice:'公开版不附批量价格快照，本次未实时核价。查询官网请明确设置 live=true。'+notes.price+' 如有 sourceTitle，金额来自所列快照。url 是身份核对入口，不能作为报价凭证，备用入口也不能核价。单位为每只原币。有效期未标的、未来的、院校参考的分别标记。核实完整基因型和对照角色。',action:prices.length?undefined:'未匹配有效规格，请确认过滤条件或向供方询价，不得将空值计作零。'}
 })
 define('papers','用 strain 传品系或图鉴 id。第 n 条起传 offset=n-1，limit 为条数。获取品系相关 PubMed 论文出处、原始研究、背景文献与厂商文章线索。可返回 pmcUrl 全文与 doiUrl 出版商入口。区分题名或摘要匹配，未核实的货号不作具体使用证明。',object({strain,...paging},['strain']),a=>{
  const x=resolve(a.strain)
  return {name:x.name,term:x.term,search:x.searchUrl,...page(x.papers.map(p=>({...p,url:paperUrl(p),level:papersLabel[p.where]})),a),notice:notes.evidence}
 })
-define('resources','用 kind=resources 查机构、vendors 查供应商，query 传名称。查官方实验小鼠资源库、设计与福利指南、供应机构或覆盖统计。严格按 urlLabel 说明入口用途，使用工具返回的完整网址。供应商 ID 可用于过滤报价。',object({
- kind:pick('resources 为机构数据库和指南，vendors 为供应方，coverage 为本版统计。',['resources','vendors','coverage']),query:text('可选，名称、地区代号或关键词。'),...paging
+define('resources','用 kind=knowledge 查饲养、繁育、遗传、福利等小鼠知识，experiments 查实验介绍、预计实验周期、非预期结果及简短设计，resources 查机构、vendors 查供应商。query 传问题、名称或条目 ID。查官方实验小鼠资源库、设计与福利指南、供应机构或覆盖统计。严格按 urlLabel 说明入口用途，使用工具返回的完整网址。供应商 ID 可用于过滤报价。',object({
+ kind:pick('knowledge 为小鼠知识，experiments 为实验介绍，resources 为机构资源，vendors 为供应方，coverage 为本版统计。',['resources','vendors','coverage','knowledge','experiments']),query:text('可选，名称、地区代号、知识问题、实验目标或返回的条目 ID。'),...paging
 }),a=>{
  const kind=a.kind??'resources'
- if(kind==='coverage')return {stats,notice:notes.availability}
+ if(kind==='coverage')return {stats,knowledge:lessonsFor().length,experiments:experimentsFor().length,reviewed,notice:notes.availability}
+ if(kind==='knowledge'||kind==='experiments'){
+  const learning=kind==='knowledge'
+  const hits=learning?lessonsFor(a.query):experimentsFor(a.query)
+  const list=page(hits.map(learning?lessonPreview:studyPreview),a)
+  return {kind,checked:reviewed,...list,detail:a.query&&hits[list.offset]||undefined,
+   notice:!hits.length?'没有对应条目。请补充正向研究终点或在索引中选择。':'detail 对应本页第一条，其他条目请用其 id 作为 query。仅供学习和设计讨论，请遵照本机构批准的方案与兽医要求。'}
+ }
  const q=key(a.query)
  return {kind,markets,counts:kind==='vendors'?'coverage 中 profiles 为关联图鉴数，entries 含扩展条目，list 为厂商标价规格，campus 为院校参考规格。零表示本包未附该资料。':undefined,...page((kind==='vendors'?vendors.map(v=>({...v,coverage:vendorSummary[v.id],inquiry:inquiryFor(v.id)})):resources).filter(o=>!q||key(Object.values(o).join(' ')).includes(q)),a),notice:notes.availability}
 })

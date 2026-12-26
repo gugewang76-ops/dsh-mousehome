@@ -2,6 +2,10 @@
 
 固定资料的核对日为 2026-12-18。官网核价仅在主动查询时向预设网站发送只读请求，不会发送询价单或采购订单。产品可能下架或改变交货形式，成交价以供方的书面回复为准。原页不可达时提供标明用途的备用入口。单位介绍、文献检索和指南不能证明库存或价格。
 
+## 小鼠知识与实验设计
+
+知识专栏和实验卡片核对于 2026-12-23，图鉴及价格资料各自保留原日期。文章由项目整理，公开指南用于说明依据。繁育时间见 [JAX 群体规划](https://www.jax.org/jax-mice-and-services/customer-support/technical-support/breeding-and-husbandry-support/colony-planning)，照护见 [NC3Rs 小鼠饲养](https://nc3rs.org.uk/3rs-resource-library/housing-and-husbandry-mouse)，实验设计参照 [ARRIVE 2.0](https://arriveguidelines.org/arrive-guidelines) 和 [NC3Rs 实验单位](https://eda.nc3rs.org.uk/index.php/experimental-design-unit)。乳腺研究示例按[原始研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC8875418/)分开解释不同来源，另列[动物福利与人道终点依据](https://www.nature.com/articles/6605642)。各篇还列有相应品系记录和论文。设计提纲是便于讨论的编辑性归纳，不能代替批准的实验方案。
+
 ## 图鉴与文献
 
 图鉴包括 116 个品系、模型、杂交组合与商品队列参考条目。背景说明结合产品页、[MGI](https://www.informatics.jax.org/)、品系研究以及命名规则整理。论文仅收录题录、链接及简要关联说明。未收录论文全文或摘要。根据 [Europe PMC](https://www.ebi.ac.uk/about/teams/literature-services/) 的 PubMed 编号和题名匹配 PMCID、DOI，提供 PMC 文章或出版商入口。出版商访问可能受限。核对实验用途时请读原文 Methods。
@@ -91,6 +95,54 @@ DSH 官方实时价采用预先核对的 HTTPS 地址。维通利华、辽宁长
 ## 外链核验
 
 个别资料页对自动请求有限制，可能出现空白、证书或可用性问题。部分来源使用能核实内容的检索快照，链接当下可用性以访问时为准。遇证书异常时请停止访问，改用官方其他入口，勿跳过浏览器警告。
+
+## 周期实例与结果判读
+
+以下链接支持卡片列出的观察时间和特定队列说明。各卡片均就近标明时间依据。不同论文的材料、宿主、起点和终点可能不同。解析结果中的「研究实例」附特定论文，其余情况是需要排查的可能解释，不表示论文观察到了这些现象。
+
+- [4T1 与 E0771 的原位队列和肺部读数](https://pmc.ncbi.nlm.nih.gov/articles/PMC5006904/)
+- [原发灶与肺部评估分期的队列](https://pmc.ncbi.nlm.nih.gov/articles/PMC13174484/)
+- [CT26、MC38 的时间序列](https://pmc.ncbi.nlm.nih.gov/articles/PMC6883640/)
+- [B16-F10 与 MC38 的第 13 天读数](https://pmc.ncbi.nlm.nih.gov/articles/PMC8277685/)
+- [LLC 队列的 21 天体积记录](https://pmc.ncbi.nlm.nih.gov/articles/PMC11593872/)
+- [GL261 的纵向影像](https://pmc.ncbi.nlm.nih.gov/articles/PMC12936905/)
+- [Panc02-luc 联合模型的第 21 天评估](https://pmc.ncbi.nlm.nih.gov/articles/PMC11194278/)
+- [乳腺肿瘤初代移植的等待分布](https://pmc.ncbi.nlm.nih.gov/articles/PMC3818141/)
+- [MDA-MB-231 标记株的纵向信号](https://pmc.ncbi.nlm.nih.gov/articles/PMC6831199/)
+- [MCF-7 与间质细胞的联合队列](https://pmc.ncbi.nlm.nih.gov/articles/PMC4220086/)
+- [ApcMin 相关基因型的多周龄比较](https://pmc.ncbi.nlm.nih.gov/articles/PMC2816700/)
+- [饮食背景、脂肪组织与糖代谢](https://pmc.ncbi.nlm.nih.gov/articles/PMC9489915/)
+- [饮食相关肝脏脂质沉积](https://pmc.ncbi.nlm.nih.gov/articles/PMC10486336/)
+- [ob/ob 与 db/db 的体重序列](https://pmc.ncbi.nlm.nih.gov/articles/PMC6432735/)
+- [NOD 背景的分组发病曲线](https://pmc.ncbi.nlm.nih.gov/articles/PMC3230053/)
+- [Ins2 杂合与纯合的发病窗口](https://pmc.ncbi.nlm.nih.gov/articles/PMC150879/)
+- [雄性 db/db 的分龄变化](https://pmc.ncbi.nlm.nih.gov/articles/PMC3855780/)
+- [B6J 生长和体成分](https://pmc.ncbi.nlm.nih.gov/articles/PMC4119710/)
+- [糖耐量曲线与分时段面积](https://pmc.ncbi.nlm.nih.gov/articles/PMC4385873/)
+- [ApoE 缺失小鼠的斑块进展](https://pmc.ncbi.nlm.nih.gov/articles/PMC4454994/)
+- [空间学习和次日记忆测试](https://pmc.ncbi.nlm.nih.gov/articles/PMC3242934/)
+- [旷场与高架任务的观察时段](https://pmc.ncbi.nlm.nih.gov/articles/PMC11291325/)
+- [BTBR 与 B6J 三箱社交比较](https://pmc.ncbi.nlm.nih.gov/articles/PMC2928226/)
+- [三天运动学习曲线](https://pmc.ncbi.nlm.nih.gov/articles/PMC3982074/)
+- [同一树突的多日成像](https://pmc.ncbi.nlm.nih.gov/articles/PMC8542616/)
+- [视动反应的单次记录窗口](https://pmc.ncbi.nlm.nih.gov/articles/PMC11251169/)
+- [B6 等品系的分龄听阈](https://pmc.ncbi.nlm.nih.gov/articles/PMC2858220/)
+- [DBA/2J 眼压和视觉通路随访](https://pmc.ncbi.nlm.nih.gov/articles/PMC5854610/)
+- [rd10 多日龄阶段比较](https://pmc.ncbi.nlm.nih.gov/articles/PMC9345760/)
+- [雌性 B6J 的骨量与周龄](https://pmc.ncbi.nlm.nih.gov/articles/PMC5841068/)
+- [D2.mdx 肌群的年龄变化](https://pmc.ncbi.nlm.nih.gov/articles/PMC7442653/)
+- [皮肤经表皮失水恢复曲线](https://pmc.ncbi.nlm.nih.gov/articles/PMC7062528/)
+- [db/db 皮肤修复的两周记录](https://pmc.ncbi.nlm.nih.gov/articles/PMC11807023/)
+- [不同月龄的 B 细胞特征](https://pmc.ncbi.nlm.nih.gov/articles/PMC8976758/)
+- [NC/NgaTnd 与环境相关的皮炎表现](https://pmc.ncbi.nlm.nih.gov/articles/PMC3005841/)
+- [肠道炎症与体重的恢复时间](https://pmc.ncbi.nlm.nih.gov/articles/PMC3996699/)
+- [NZB/W F1 的蛋白尿随访](https://pmc.ncbi.nlm.nih.gov/articles/PMC1904997/)
+- [DBA/1J 关节评分队列](https://pmc.ncbi.nlm.nih.gov/articles/PMC9408405/)
+- [16 周造血嵌合与标记背景](https://pmc.ncbi.nlm.nih.gov/articles/PMC4911492/)
+- [多品系健康与寿命队列](https://pmc.ncbi.nlm.nih.gov/articles/PMC2768517/)
+- [遗传异质群的长期体重轨迹](https://pmc.ncbi.nlm.nih.gov/articles/PMC9286741/)
+- [Avy 后代毛色与世代](https://pmc.ncbi.nlm.nih.gov/articles/PMC2574783/)
+- [ICR 对照组生长轨迹](https://pmc.ncbi.nlm.nih.gov/articles/PMC5111843/)
 
 ## 内容使用
 

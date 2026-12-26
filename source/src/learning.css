@@ -1,0 +1,180 @@
+.mh .mh-learning-tools{padding:18px var(--mh-pad);background:var(--mh-wash);border-color:var(--mh-line)}
+.mh .mh-reading-head,.mh .mh-reading-switch,.mh .mh-lesson-cats,.mh .mh-reading-label,.mh .mh-related,.mh .mh-read-signal,.mh .mh-reading-refs>div:first-child,.mh .mh-guidance h3,.mh .mh-study h4,.mh .mh-checklist h4{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.mh .mh-reading-head{gap:16px;justify-content:space-between}
+.mh .mh-reading-switch{padding:4px;border-radius:13px;background:var(--mh-surface);border:1px solid var(--mh-line);gap:3px}
+.mh .mh-reading-switch button,.mh .mh-reading-switch button:hover:not(:disabled){padding:9px 15px;background:transparent;border:0;box-shadow:none;color:var(--mh-sub);border-radius:9px}
+.mh .mh-reading-switch button[aria-pressed=true],.mh .mh-reading-switch button[aria-pressed=true]:hover:not(:disabled){background:var(--mh-cta);color:var(--mh-on-cta)}
+.mh .mh-reading-switch button[aria-pressed=false]:hover:not(:disabled){background:var(--mh-soft);color:var(--mh-accent)}
+.mh .mh-reading-switch b{font-size:11px;font-weight:600;border-radius:6px;min-width:21px;background:color-mix(in srgb,currentColor 13%,transparent);line-height:19px}
+.mh .mh-read-search{flex:1 1 280px;max-width:575px}
+.mh .mh-read-search .mh-search{height:45px;background:var(--mh-surface);border-color:var(--mh-line)}
+.mh .mh-lesson-cats{gap:6px}
+.mh .mh-learning-tools .mh-lesson-cats{margin-top:13px}
+.mh .mh-lesson-cats button.chip{background:transparent;border:1px solid transparent;padding:6px 12px;color:var(--mh-sub);font-size:13px}
+.mh .mh-lesson-cats button.chip[aria-pressed=true],.mh .mh-lesson-cats button.chip:hover:not(:disabled){background:var(--mh-surface);border-color:var(--mh-line);color:var(--mh-accent);box-shadow:var(--mh-control-shadow)}
+.mh .mh-reading-layout{display:grid;grid-template-columns:minmax(245px,27%) minmax(0,1fr);align-items:start;gap:var(--mh-gap)}
+.mh .mh-contents{position:sticky;top:12px;padding:10px 8px;overflow:hidden}
+.mh .mh-contents>.mh-row{padding:7px 10px 13px;margin:0 3px 6px;border-bottom:1px solid var(--mh-border)}
+.mh .mh-read-menu{max-height:clamp(250px,calc(100vh - 260px),775px);overflow:auto;scrollbar-width:thin;scrollbar-color:var(--mh-line) transparent;padding-right:3px}
+.mh .mh-read-menu button,.mh .mh-read-menu button:hover:not(:disabled){width:100%;background:transparent;text-align:left;justify-content:space-between;border:1px solid transparent;border-radius:12px;box-shadow:none;padding:10px 12px;font-weight:550;font-size:14px;line-height:1.55;gap:6px}
+.mh .mh-read-menu button small{display:block;font-size:11.5px;font-weight:475;margin-bottom:2px}
+.mh .mh-read-menu button[aria-current=true],.mh .mh-read-menu button[aria-current=true]:hover:not(:disabled){background:var(--mh-tint);color:var(--mh-accent);border-color:var(--mh-line);font-weight:650}
+.mh .mh-read-menu button[aria-current=true] small{color:var(--mh-accent)}
+.mh .mh-read-menu button svg{color:var(--mh-muted);width:15px}
+.mh .mh-read-menu button:hover:not(:disabled){color:var(--mh-accent);background:var(--mh-soft)}
+.mh .mh-read-menu button:focus-visible{outline-offset:-2px}
+.mh .mh-reader{padding:clamp(20px,2.5cqi,38px) clamp(20px,3.3cqi,50px);outline-offset:-2px}
+.mh .mh-reader:focus:not(:focus-visible){outline:0}
+.mh .mh-reader-cta{float:right;margin:0 0 10px 12px}
+.mh .mh-reading-label{font-weight:660;color:var(--mh-accent);font-size:13px;margin-bottom:10px}
+.mh .mh-reading-label svg,.mh .mh-reading-refs svg:first-child,.mh .mh-study h4 svg,.mh .mh-checklist h4 svg,.mh .mh-guidance h3 svg,.mh .mh-read-signal svg{width:17px;height:17px;color:var(--mh-accent)}
+.mh .mh-reading-label span{border-left:1px solid var(--mh-line);padding-left:9px;font-weight:500;line-height:1.12;color:var(--mh-sub);font-size:12.5px}
+.mh .mh-reader h3,.mh .mh-study h3{font-size:clamp(20px,2.05cqi,26px);letter-spacing:-.025em;margin-bottom:10px}
+.mh .mh-article .mh-lede,.mh .mh-study .mh-prose{font-size:14px;line-height:1.84;color:var(--mh-sub)}
+.mh .mh-article .mh-lede{font-size:15px;padding-bottom:20px;border-bottom:1px solid var(--mh-border)}
+.mh .mh-reading-sections section{display:grid;grid-template-columns:30px 1fr;gap:14px;margin-top:22px}
+.mh .mh-reading-sections section>span,.mh .mh-study-flow b{border-radius:9px;padding:6px 0;text-align:center;line-height:17px;font-weight:670;color:var(--mh-accent);background:var(--mh-tint);font-size:12px;align-self:start}
+.mh .mh-reading-sections h4{font-size:16px;margin:3px 0 7px}
+.mh .mh-reading-sections p{font-size:14.5px;line-height:1.94;max-width:58em;color:color-mix(in srgb,var(--mh-ink) 83%,var(--mh-sub))}
+.mh .mh-checklist{margin-top:23px;padding:13px 20px 17px;background:var(--mh-soft);border-radius:13px;border:1px solid var(--mh-border)}
+.mh .mh-checklist label{display:flex;align-items:flex-start;gap:9px;cursor:pointer;padding:6px 0}
+.mh .mh-checklist input[type=checkbox]{appearance:auto;width:16px;height:16px;margin:3px 0 0;accent-color:var(--mh-accent);flex:none}
+.mh .mh-checklist input:checked+span{color:var(--mh-sub);text-decoration:line-through}
+.mh .mh-checklist>small{display:block;margin-top:8px}
+.mh .mh-reading-refs{border-top:1px solid var(--mh-border);padding-top:16px;margin-top:20px}
+.mh .mh-reading-refs>div:first-child{font-weight:630;font-size:13px;margin-bottom:7px}
+.mh .mh-reading-refs small{font-weight:430}
+.mh .mh-reading-refs .mh-actions{gap:5px 16px}
+.mh .mh-reading-refs a{display:inline-flex;align-items:center;max-width:100%;min-width:0;white-space:normal;overflow-wrap:anywhere}
+.mh .mh-related,.mh .mh-reading-next{margin-top:17px}
+.mh .mh-related button.chip{white-space:normal;text-align:left;line-height:1.55}
+.mh .mh-reading-footer{margin-top:20px;padding-top:18px;border-top:1px solid var(--mh-border)}
+.mh .mh-article button,.mh .mh-study button{max-width:100%}
+.mh .mh-study-link{margin-top:7px}
+.mh .mh-ideas{gap:14px}
+.mh .mh-jump,.mh .mh-live-hint{display:flex;flex-wrap:wrap;align-items:center;gap:7px}
+.mh .mh-jump button,.mh .mh-live-hint button{padding:5px 9px;min-height:30px;font-size:12.5px;line-height:1.5}
+.mh .mh-live-hint button.bare{white-space:normal;min-width:0;text-align:left;color:var(--mh-accent)}
+.mh .mh-live-hint button svg,.mh .mh-jump button svg{width:15px;height:15px}
+.mh .mh-jump .soft{border:1px solid var(--mh-line)}
+.mh .mh-candidate-list:focus:not(:focus-visible),.mh .mh-design-section:focus:not(:focus-visible){outline:none}
+.mh .mh-ideas .mh-lesson-cats .chip[aria-pressed=true]{background:var(--mh-tint)}
+.mh .mh-guidance .mh-prompt{gap:11px;padding-block:18px}
+.mh .mh-result-intro{display:flex;flex-direction:column;gap:8px}
+.mh .mh-result-intro>p{font-size:13.5px;color:var(--mh-sub)}
+.mh .mh-read-signal{font-size:13px;font-weight:610;gap:5px}
+.mh .mh-result-intro .chip{color:var(--mh-accent);border-color:var(--mh-line)}
+.mh .mh-goal-layout{display:grid;grid-template-columns:minmax(316px,39%) minmax(0,1fr);gap:var(--mh-gap);align-items:start}
+.mh .mh-candidate-list,.mh .mh-candidate-list>.mh-stack{gap:12px}
+.mh .mh-candidate-list>.mh-row{padding-inline:2px}
+.mh .mh-match-note{font-size:13.5px;color:var(--mh-sub)}
+@container mousehome (min-width:851px){
+ .mh .mh-goal-layout>.mh-candidate-list[data-fits]{position:sticky;top:12px;align-self:start}
+}
+.mh .mh-goal-layout .mh-match{padding:clamp(16px,1.7cqi,23px)}
+.mh .mh-match .mh-why{color:var(--mh-accent);font-weight:570}
+.mh .mh-genetic{padding-top:8px;border-top:1px solid var(--mh-border)}
+.mh .mh-genetic summary{cursor:pointer;font-size:13px;font-weight:560;color:var(--mh-sub);display:flex;align-items:center;gap:5px;list-style:none}
+.mh .mh-genetic summary svg{width:14px;height:14px}
+.mh .mh-genetic[open] svg{transform:rotate(180deg)}
+.mh .mh-genetic p{font-size:13px;margin-top:6px}
+.mh .mh-candidate-list .mh-match>.mh-actions{gap:7px;padding-top:2px}
+.mh .mh-candidate-list .mh-match>.mh-actions button{font-size:12.5px;padding-inline:10px}
+.mh .mh-study{min-width:0}
+.mh .mh-period{margin:16px 0 0;border:1px solid var(--mh-line);border-radius:13px;padding:15px 16px 10px;background:var(--mh-surface);line-height:1.7;overflow-wrap:anywhere}
+.mh .mh-period-head,.mh .mh-period-nav,.mh .mh-period-evidence{display:flex;align-items:center;flex-wrap:wrap;gap:5px 12px}
+.mh .mh-period-head,.mh .mh-period-nav{justify-content:space-between}
+.mh .mh-period-head h4{margin:0;color:var(--mh-accent);font-size:14px}
+.mh .mh-period-head strong{background:var(--mh-tint);padding:3px 9px;border-radius:8px;color:var(--mh-accent-hover);font-size:15px;font-weight:680;line-height:1.5}
+.mh .mh-period>p{font-size:14px;line-height:1.72;margin:9px 0 0}
+.mh .mh-period>p.mh-period-limit{font-size:13px;color:var(--mh-sub);margin-top:4px}
+.mh .mh-period-evidence{margin-top:9px;font-size:12.5px;gap:3px 10px}
+.mh .mh-period-evidence b{color:var(--mh-sub);font-weight:560}
+.mh .mh-period-evidence a,.mh .mh-finding a{white-space:normal;max-width:100%;display:inline-flex;align-items:center;gap:3px}
+.mh .mh-period-nav{margin-top:10px;border-top:1px solid var(--mh-border);padding-top:7px}
+.mh .mh-period-nav small{font-size:12px;color:var(--mh-sub);flex:1 1 200px;line-height:1.58}
+.mh .mh-period-nav button.bare{padding:5px 0;min-height:30px;white-space:normal;font-size:13px;color:var(--mh-accent)}
+.mh .mh-study-bottom .mh-attention:focus-visible{outline:2px solid var(--mh-accent);outline-offset:2px}
+.mh .mh-findings{margin:10px 0 14px;display:grid;gap:9px;min-width:0}
+.mh .mh-findings h5{font-size:13.5px;color:var(--mh-gold);font-weight:600;margin:0;line-height:1.45}
+.mh .mh-finding{background:var(--mh-surface);border:1px solid var(--mh-border);border-radius:11px;padding:12px 14px;overflow-wrap:anywhere;min-width:0}
+.mh .mh-finding h6{margin:0 0 6px;display:flex;align-items:baseline;gap:9px;font-size:14px;line-height:1.57;color:var(--mh-ink);font-weight:650}
+.mh .mh-finding h6 span{border-radius:7px;flex:none;background:var(--mh-amber);color:var(--mh-gold);width:21px;text-align:center;font-size:12px;line-height:21px}
+.mh .mh-finding p{margin:5px 0 0;color:var(--mh-sub);font-size:13px;line-height:1.76}
+.mh .mh-finding p b{color:var(--mh-gold);font-weight:620;margin-right:8px}
+.mh .mh-finding p:last-child b{color:var(--mh-accent)}
+@container (max-width:480px){.mh .mh-period,.mh .mh-finding{padding:12px}.mh .mh-period-head strong{font-size:14px}.mh .mh-period-nav small{flex-basis:100%}}
+.mh .mh-outcome{clear:both;background:var(--mh-wash);display:flex;align-items:flex-start;gap:11px;border:1px solid var(--mh-line);border-radius:12px;padding:13px 15px;margin-top:15px}
+.mh .mh-outcome>svg{width:19px;height:19px;color:var(--mh-accent);margin-top:2px}
+.mh .mh-outcome strong{color:var(--mh-accent);font-size:13px}
+.mh .mh-outcome p{font-weight:560;margin-top:2px}
+.mh .mh-study>h4{margin:19px 0 10px}
+.mh .mh-study-flow{padding:0;list-style:none;margin:0;position:relative}
+.mh .mh-study-flow li{display:grid;grid-template-columns:27px minmax(0,1fr);gap:12px;line-height:1.74;position:relative;isolation:isolate}
+.mh .mh-study-flow li+li{margin-top:12px}
+.mh .mh-study-flow b{padding:5px 0;border-radius:30px}
+.mh .mh-study-flow span{padding-top:2px}
+.mh .mh-study-flow li:not(:last-child):before{content:"";width:1px;background:var(--mh-line);position:absolute;left:13px;top:25px;bottom:-14px;z-index:-1}
+.mh .mh-study-bottom{margin-top:18px;display:grid;gap:12px}
+.mh .mh-study-bottom>div{padding:15px 17px;background:var(--mh-soft);border-radius:13px;font-size:13.5px;line-height:1.75}
+.mh .mh-study-bottom>div:last-child{background:var(--mh-amber)}
+.mh .mh-study-bottom>div:last-child h4,.mh .mh-study-bottom>div:last-child h4 svg{color:var(--mh-gold)}
+.mh .mh-study-bottom h4{margin-bottom:7px}
+.mh .mh-follow{color:var(--mh-accent);margin-top:6px}
+.mh .mh-boundary{display:block;margin-top:12px}
+@container mousehome (min-width:971px) and (max-width:1160px){
+ .mh .mh-hrow{gap:9px}
+ .mh nav button,.mh nav button:hover:not(:disabled){padding:8px;gap:5px;font-size:13px}
+ .mh nav button>svg{width:15px;height:15px}
+}
+@container mousehome (min-width:971px) and (max-width:1040px){
+ .mh nav button>svg{display:none}
+}
+@container mousehome (max-width:850px){
+ .mh .mh-goal-layout{grid-template-columns:1fr}
+ .mh .mh-candidate-list>.mh-stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(285px,100%),1fr))}
+ .mh .mh-reading-layout{grid-template-columns:218px minmax(0,1fr)}
+ .mh .mh-reader-cta{float:none;margin:0 0 14px}
+ .mh .mh-reading-sections section{gap:9px}
+ .mh .mh-read-search{max-width:100%}
+ .mh .mh-lesson-cats button.chip{padding:6px 8px}
+}
+@container mousehome (max-width:720px){
+ .mh .mh-reading-layout{grid-template-columns:minmax(0,1fr)}
+ .mh .mh-guidance .mh-prompt.has-results .mh-examples{display:none}
+ .mh .mh-guidance:has(.has-results) .mh-page-lead p{display:none}
+ .mh .mh-guidance:has(.has-results) .mh-section-title{gap:8px}
+ .mh .mh-jump{justify-content:space-between;width:100%}
+ .mh .mh-jump button{padding:7px 11px}
+ .mh .mh-contents{position:static}
+ .mh .mh-read-menu{max-height:167px}
+ .mh .mh-read-menu button,.mh .mh-read-menu button:hover:not(:disabled){padding:7px 10px}
+ .mh .mh-read-menu button small{display:inline;margin-right:10px}
+ .mh .mh-contents>.mh-row{padding:3px 9px 8px}
+ .mh .mh-reading-head{gap:11px}
+ .mh .mh-reading-switch{flex:1 1 100%;flex-wrap:nowrap}
+ .mh .mh-reading-switch button,.mh .mh-reading-switch button:hover:not(:disabled){flex:1;padding:9px 6px}
+ .mh .mh-lesson-cats{gap:3px}
+ .mh .mh-reading-sections p{font-size:14px}
+ .mh .mh-reader{padding:17px}
+ .mh .mh-result-intro>.mh-row{gap:5px}
+ .mh .mh-guidance .mh-prompt .mh-actions{gap:6px}
+}
+@container mousehome (min-width:461px) and (max-width:690px){
+ .mh nav button>svg,.mh nav button i{display:none}
+ .mh nav button,.mh nav button:hover:not(:disabled){padding-inline:5px}
+ .mh nav{justify-content:space-between;gap:2px}
+}
+@container mousehome (max-width:460px){
+ .mh nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px 5px;padding:6px 0}
+ .mh nav button,.mh nav button:hover:not(:disabled){padding:4px 2px;min-height:29px;font-size:12.5px}
+ .mh nav button>svg{display:inline-block;width:14px;height:14px}
+ .mh .mh-reading-switch button,.mh .mh-reading-switch button:hover:not(:disabled){font-size:12px;gap:4px;padding:8px 2px}
+ .mh .mh-reading-footer{gap:3px}
+ .mh .mh-reading-footer button{font-size:12px;padding:7px 6px}
+ .mh .mh-reader{padding:15px}
+ .mh .mh-checklist{padding:10px 12px}
+ .mh .mh-reading-sections section{grid-template-columns:25px 1fr}
+ .mh .mh-lesson-cats button.chip{font-size:12px;padding:5px 7px}
+ .mh .mh-guidance .mh-result-intro .mh-tags{gap:3px}
+}

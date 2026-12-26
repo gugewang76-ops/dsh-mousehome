@@ -1,6 +1,7 @@
 import React,{useEffect,useMemo,useState,useRef} from 'react'
 import {BookOpen,ChevronRight,ChevronDown,Dna,ShieldCheck,FlaskConical,CalendarRange,ScrollText,FolderSearch,Search,ArrowRight,Camera,Download,ExternalLink,Mouse,Compass,PanelLeft,Microscope,Check,SlidersHorizontal,Copy,HeartPulse,Clock,ArrowLeft} from 'lucide-react'
 import {general,refs,pubmed,paperLinks,notes,papersLabel,paperUrl,stats,types,curated,rows,find,priceRows,stockLinks,vendors,evidenceOptions} from './catalog.js'
+import {relatedExperiments} from './guide.js'
 import {restricted,scopeMessage} from './scope.js'
 import {coverageCSV,papersCSV,download} from './exports.js'
 import {useApp,Link,Alternative,Empty,SearchBox,Notice,AddCompare,Badge,Subnav,Select,Facts,Sources,fmt,Pager,Helix} from './widgets.jsx'
@@ -64,7 +65,7 @@ function Overview({x}){
  <FactsCard Icon={Dna} title="遗传背景"><p>{x.genetics}</p></FactsCard>
  <FactsCard Icon={ShieldCheck} title="免疫背景"><p>{x.immune}</p>{x.biology.h2&&<Link href={x.biology.h2.url}>H2 单倍型 {x.biology.h2.haplotype} · 查 MGI 表 1</Link>}</FactsCard>
  </div>
- <FactsCard Icon={FlaskConical} title="研究方向"><div className="mh-tags">{x.applications.map(a=><Badge key={a} tone="accent">{a}</Badge>)}</div></FactsCard>
+ <FactsCard Icon={FlaskConical} title="研究方向"><div className="mh-tags">{x.applications.map(a=><Badge key={a} tone="accent">{a}</Badge>)}</div>{relatedExperiments(x.id).length>0&&<button className="bare mh-study-link" onClick={()=>go('learn',{reading:'experiments',studyQuery:x.name,studySection:'',studyId:''})}><FlaskConical/>查看相关实验<ArrowRight/></button>}</FactsCard>
  <Notice warn><strong>选型提醒　</strong>{x.caution}</Notice>
  <div className="mh-bio-strip" role="group" aria-label="快速查阅">{x.biology.life&&<button onClick={()=>set({detail:'life'})}><HeartPulse/>寿命资料 <b>{x.biology.life.length} 项</b><ChevronRight/></button>}
  {x.biology.gestation&&<button onClick={()=>set({detail:'life'})}><Clock/>平均妊娠 <b>{(x.biology.gestation.hours.mean/24).toFixed(1)} 天</b><ChevronRight/></button>}

@@ -78,7 +78,7 @@ async function publicDocument(src,signal){
  const abort=signal?AbortSignal.any([timeout,signal]):timeout
  const types=src.pdf?['application/pdf','application/octet-stream']:src.asset==='jpeg'?['image/jpeg','image/jpg']:src.asset==='layout'?['application/javascript','text/javascript']:['text/html','application/xhtml+xml']
  const res=await fetch(u.href,{method:'GET',redirect:'manual',credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store',signal:abort,
-  headers:{'Accept':src.pdf?'application/pdf':types.join(','),...(asset?{Referer:src.referer}:{}),...(tag?{'If-None-Match':tag}:{}),'Cache-Control':'no-cache','User-Agent':'MouseHome/0.1.13 (public catalog verification)'}})
+  headers:{'Accept':src.pdf?'application/pdf':types.join(','),...(asset?{Referer:src.referer}:{}),...(tag?{'If-None-Match':tag}:{}),'Cache-Control':'no-cache','User-Agent':'MouseHome/0.2.0 (public catalog verification)'}})
  abort.throwIfAborted()
  if(res.status===304){
   // If-None-Match can use weak comparison. Require the very same strong
